@@ -6,8 +6,8 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 100.33 138.43)
-		(size 24.13 12.7)
+		(at 177.8 88.9)
+		(size 50.8 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -20,9 +20,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "01689c2a-76f5-44bb-b50e-e658008d7d7b")
-		(property "Sheetname" "SPI_sensor"
-			(at 100.33 137.7184 0)
+		(uuid "50e11b51-c696-4b5d-a9fd-9f116baf2bd0")
+		(property "Sheetname" "motion"
+			(at 177.8 88.1884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32,468 +32,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "SPI_sensor.kicad_sch"
-			(at 100.33 151.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "12")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 100.33 104.14)
-		(size 24.13 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "0da28d60-6938-405b-98df-764a586bd8f3")
-		(property "Sheetname" "I2C_sensor"
-			(at 100.33 103.4284 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "I2C_sensor.kicad_sch"
-			(at 100.33 114.8846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "10")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 179.07 86.36)
-		(size 22.86 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "4acebd85-403b-4bec-b24c-1bd8b10d0c74")
-		(property "Sheetname" "motor_driver"
-			(at 179.07 85.6484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "motor_driver.kicad_sch"
-			(at 179.07 97.1046 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 100.33 83.82)
-		(size 24.13 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "8d2106cc-2184-4f4f-ac5b-9d1045f0be69")
-		(property "Sheetname" "mcu_esp"
-			(at 100.33 83.1084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "mcu_esp.kicad_sch"
-			(at 100.33 94.5646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "9")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 138.43 148.59)
-		(size 25.4 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "9d6b95e3-b101-46a9-b2b4-8f5832b3ebef")
-		(property "Sheetname" "rail_3v"
-			(at 138.43 147.8784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "rail_3v.kicad_sch"
-			(at 138.43 159.3346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 138.43 93.98)
-		(size 25.4 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "c0b150d0-d8c9-4b11-914a-dcf457347887")
-		(property "Sheetname" "regulator_3v"
-			(at 138.43 93.2684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "regulator_3v.kicad_sch"
-			(at 138.43 107.2646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 100.33 158.75)
-		(size 24.13 8.89)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "cfb2f9da-3b3f-4d49-bda4-8b116a370bf8")
-		(property "Sheetname" "UART_sensor"
-			(at 100.33 158.0384 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "UART_sensor.kicad_sch"
-			(at 100.33 168.2246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "13")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 138.43 72.39)
-		(size 25.4 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "d4807ce1-162c-49c5-8453-d6fe91e5fe82")
-		(property "Sheetname" "power_management"
-			(at 138.43 71.6784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "power_management.kicad_sch"
-			(at 138.43 85.6746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 100.33 121.92)
-		(size 24.13 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "d8cd5bf6-7a20-4680-bf62-142f937669d2")
-		(property "Sheetname" "I2C_extra"
-			(at 100.33 121.2084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "I2C_extra.kicad_sch"
-			(at 100.33 132.6646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "11")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 179.07 105.41)
-		(size 22.86 8.89)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "dbe8d0ae-36aa-409a-82ae-b9c8618fed7d")
-		(property "Sheetname" "motor_encoder"
-			(at 179.07 104.6984 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "motor_encoder.kicad_sch"
-			(at 179.07 114.8846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "8")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 138.43 132.08)
-		(size 25.4 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "eddef742-001c-444c-9acb-bfdbc8fd0c21")
-		(property "Sheetname" "rail_5v"
-			(at 138.43 131.3684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "rail_5v.kicad_sch"
-			(at 138.43 142.8246 0)
+		(property "Sheetfile" "motion.kicad_sch"
+			(at 177.8 114.8846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -512,8 +52,8 @@
 		)
 	)
 	(sheet
-		(at 100.33 67.31)
-		(size 24.13 10.16)
+		(at 114.3 127)
+		(size 50.8 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -526,9 +66,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "f2633ec0-195f-4d89-80b5-d11d017800f3")
-		(property "Sheetname" "ADC_sensor"
-			(at 100.33 66.5984 0)
+		(uuid "632d5978-90a5-43f3-98d9-9e457fcc1801")
+		(property "Sheetname" "sensor"
+			(at 114.3 126.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -538,54 +78,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ADC_sensor.kicad_sch"
-			(at 100.33 78.0546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
-					(page "14")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 138.43 114.3)
-		(size 25.4 11.43)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "fc73835b-afd6-45e1-8f3a-ddf0f018961b")
-		(property "Sheetname" "buck_5v"
-			(at 138.43 113.5884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "buck_5v.kicad_sch"
-			(at 138.43 126.3146 0)
+		(property "Sheetfile" "sensor.kicad_sch"
+			(at 114.3 152.9846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -599,6 +93,98 @@
 			(project "micromouse_pcb_v1"
 				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 88.9)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8a155164-9ff3-49ca-a556-132d396ee0cf")
+		(property "Sheetname" "power_rail"
+			(at 50.8 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_rail.kicad_sch"
+			(at 50.8 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 50.8)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d4807ce1-162c-49c5-8453-d6fe91e5fe82")
+		(property "Sheetname" "power_management"
+			(at 114.3 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_management.kicad_sch"
+			(at 114.3 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150"
+					(page "2")
 				)
 			)
 		)

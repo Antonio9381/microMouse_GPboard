@@ -685,7 +685,7 @@
         "uuid": "659a7223-461d-4a15-8c3e-0b796e536150"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG1-4,R1-4,MOSFET1,J1,F1,#PWR1-4,D1-3,SW1,S1,C1-2",
     "variants": []
   },
   "sheets": [
@@ -698,52 +698,16 @@
       "power_management"
     ],
     [
-      "c0b150d0-d8c9-4b11-914a-dcf457347887",
-      "regulator_3v"
+      "8a155164-9ff3-49ca-a556-132d396ee0cf",
+      "power_rail"
     ],
     [
-      "fc73835b-afd6-45e1-8f3a-ddf0f018961b",
-      "buck_5v"
+      "632d5978-90a5-43f3-98d9-9e457fcc1801",
+      "sensor"
     ],
     [
-      "eddef742-001c-444c-9acb-bfdbc8fd0c21",
-      "rail_5v"
-    ],
-    [
-      "9d6b95e3-b101-46a9-b2b4-8f5832b3ebef",
-      "rail_3v"
-    ],
-    [
-      "4acebd85-403b-4bec-b24c-1bd8b10d0c74",
-      "motor_driver"
-    ],
-    [
-      "dbe8d0ae-36aa-409a-82ae-b9c8618fed7d",
-      "motor_encoder"
-    ],
-    [
-      "8d2106cc-2184-4f4f-ac5b-9d1045f0be69",
-      "mcu_esp"
-    ],
-    [
-      "0da28d60-6938-405b-98df-764a586bd8f3",
-      "I2C_sensor"
-    ],
-    [
-      "d8cd5bf6-7a20-4680-bf62-142f937669d2",
-      "I2C_extra"
-    ],
-    [
-      "01689c2a-76f5-44bb-b50e-e658008d7d7b",
-      "SPI_sensor"
-    ],
-    [
-      "cfb2f9da-3b3f-4d49-bda4-8b116a370bf8",
-      "UART_sensor"
-    ],
-    [
-      "f2633ec0-195f-4d89-80b5-d11d017800f3",
-      "ADC_sensor"
+      "50e11b51-c696-4b5d-a9fd-9f116baf2bd0",
+      "motion"
     ]
   ],
   "text_variables": {},
