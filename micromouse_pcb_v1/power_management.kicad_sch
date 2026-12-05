@@ -522,6 +522,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Polyfuse"
 			(pin_numbers
 				(hide yes)
@@ -2743,6 +2944,18 @@
 		)
 	)
 	(rectangle
+		(start 125.73 67.31)
+		(end 195.58 91.44)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "27c46b1e-04b2-4db2-8cc6-51f3d2527fc4")
+	)
+	(rectangle
 		(start 17.78 19.05)
 		(end 116.84 100.33)
 		(stroke
@@ -2788,6 +3001,26 @@
 			(justify left)
 		)
 		(uuid "62fb2e56-35ef-4910-84da-43aaf569a774")
+	)
+	(text "Battery indicator"
+		(exclude_from_sim no)
+		(at 133.604 66.548 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9c2fa669-2e6b-499e-92d8-1b29c494525a")
+	)
+	(text "Flashing fast = low battery, won't even run the code\nFlashing heartbeat = 50% battery\nSolid light = bot is running"
+		(exclude_from_sim no)
+		(at 162.052 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "af1db3b6-fff5-4751-af97-3b57cee01901")
 	)
 	(text "Batt sense "
 		(exclude_from_sim no)
@@ -2963,6 +3196,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 76.2) (xy 166.37 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34a081ab-b0df-44e0-9348-4c5f68f13b2e")
+	)
+	(wire
+		(pts
 			(xy 58.42 71.12) (xy 58.42 74.93)
 		)
 		(stroke
@@ -3020,6 +3263,16 @@
 			(type default)
 		)
 		(uuid "636b38f6-4e43-42c2-8326-ee543f557db5")
+	)
+	(wire
+		(pts
+			(xy 139.7 76.2) (xy 148.59 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ae81c85-e597-46f1-a47e-af2cb2334b7f")
 	)
 	(wire
 		(pts
@@ -3213,6 +3466,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 76.2) (xy 182.88 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daaf5049-acdd-4be6-9ec5-28ab77b3596c")
+	)
+	(wire
+		(pts
 			(xy 50.8 27.94) (xy 53.34 27.94)
 		)
 		(stroke
@@ -3261,7 +3524,7 @@
 		)
 		(uuid "6d02d71b-aed4-4ca8-8433-b95723f87f65")
 	)
-	(label "ADC GPIO 4"
+	(label "ADC GPIO 32"
 		(at 176.53 38.1 0)
 		(effects
 			(font
@@ -3280,6 +3543,17 @@
 			(justify left bottom)
 		)
 		(uuid "ca98cfde-970c-4ff3-9c33-0b02770acc6b")
+	)
+	(hierarchical_label "GPIO 4"
+		(shape output)
+		(at 139.7 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8f747a1f-8b26-4d4b-a7e7-c5df62de63d0")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3523,6 +3797,7 @@
 	(symbol
 		(lib_id "Device:R")
 		(at 81.28 87.63 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3530,10 +3805,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "60feb7e8-df75-40c9-b6a1-7c240d7a0590")
 		(property "Reference" "R1"
-			(at 83.82 86.3599 0)
+			(at 78.74 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3543,8 +3817,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1kR"
-			(at 83.82 88.8999 0)
+		(property "Value" "10kR"
+			(at 78.74 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3555,7 +3829,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
-			(at 79.502 87.63 90)
+			(at 83.058 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3597,6 +3871,85 @@
 			(project "micromouse_pcb_v1"
 				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 182.88 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "656eabbc-e58a-4416-bca3-20ab5d2a399b")
+		(property "Reference" "#PWR05"
+			(at 189.23 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 186.69 76.1999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 182.88 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e14af2c6-f4de-40a7-aed1-41e07cda07e6")
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -4213,7 +4566,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPSMB16A"
+		(property "MPN" "SMBJ10A"
 			(at 93.98 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -4273,7 +4626,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kR"
+		(property "Value" "33kR"
 			(at 157.48 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4355,7 +4708,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1kR"
+		(property "Value" "10kR"
 			(at 157.48 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4556,6 +4909,17 @@
 				)
 			)
 		)
+		(property "MPN" "BZT52C15"
+			(at 54.61 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "988f9e79-3b7a-42d3-953d-2d474720d5e3")
 		)
@@ -4745,6 +5109,177 @@
 			(project "micromouse_pcb_v1"
 				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 152.4 76.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f82e6edc-d087-413d-a6d4-bab8a61cf6e7")
+		(property "Reference" "D4"
+			(at 153.9875 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RED LED"
+			(at 153.9875 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OptoDevice:Everlight_ITR9608-F"
+			(at 152.4 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 152.4 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 152.4 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9130e2ec-d72c-4d59-a108-f6180bd85b84")
+		)
+		(pin "2"
+			(uuid "2e5e9414-32eb-48ca-a930-79492f14f15b")
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 170.18 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8b9c139-8d6c-4227-9d5e-958917963a82")
+		(property "Reference" "R5"
+			(at 170.18 69.85 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1kR"
+			(at 170.18 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 170.18 77.978 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b76524a8-c25c-48f8-8f49-4a484214c9f5")
+		)
+		(pin "2"
+			(uuid "5f1901a8-aeba-4f3a-a78d-bead60eec1fc")
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
+					(reference "R5")
 					(unit 1)
 				)
 			)
