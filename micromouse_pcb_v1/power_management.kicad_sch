@@ -6053,6 +6053,12 @@
 		(uuid "ea60abac-a1b8-42c4-89d4-875150017615")
 	)
 	(junction
+		(at 161.29 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00cc3685-db6d-4529-b80d-2d89fb534514")
+	)
+	(junction
 		(at 118.11 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6123,6 +6129,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "26da9087-a691-4569-a724-f3e3dcc47d4b")
+	)
+	(junction
+		(at 167.64 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b4b11ab-8994-4054-9b8b-acc113bb928c")
 	)
 	(junction
 		(at 158.75 160.02)
@@ -6570,6 +6582,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 148.59) (xy 161.29 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27d28e7b-1f90-4893-9e3b-ba0c9ac6e807")
+	)
+	(wire
+		(pts
 			(xy 49.53 27.94) (xy 58.42 27.94)
 		)
 		(stroke
@@ -6957,16 +6979,6 @@
 			(type default)
 		)
 		(uuid "76bc35d3-d4ab-46ea-81a9-f9d6182781db")
-	)
-	(wire
-		(pts
-			(xy 167.64 152.4) (xy 167.64 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78c37e81-cf62-446d-95d7-1ceb14d5e568")
 	)
 	(wire
 		(pts
@@ -7470,6 +7482,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 137.16) (xy 167.64 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d581d048-5607-41c9-9da4-08b88f2d3d18")
+	)
+	(wire
+		(pts
 			(xy 85.09 109.22) (xy 87.63 109.22)
 		)
 		(stroke
@@ -7769,7 +7791,7 @@
 		(uuid "8fa24a19-3011-483f-a3b6-fa4cb82a3df0")
 	)
 	(label "FET source node"
-		(at 161.29 152.4 180)
+		(at 161.29 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8166,6 +8188,85 @@
 			(project "micromouse_pcb_v1"
 				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 161.29 152.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1176ca63-435e-4ba3-9e12-c3b343d822c0")
+		(property "Reference" "#FLG03"
+			(at 159.385 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 157.48 152.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 161.29 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dabfe31-8fc7-43d4-808a-5b69a7b5c24a")
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -8679,7 +8780,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 163.83 144.78 180)
+		(at 160.02 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8690,7 +8791,7 @@
 		(fields_autoplaced yes)
 		(uuid "273bd624-9c53-412d-a2c7-fbbdfc8f8ff7")
 		(property "Reference" "#PWR021"
-			(at 163.83 138.43 0)
+			(at 153.67 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8701,7 +8802,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 163.83 139.7 0)
+			(at 154.94 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8711,7 +8812,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 144.78 0)
+			(at 160.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8722,7 +8823,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 144.78 0)
+			(at 160.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8733,7 +8834,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 144.78 0)
+			(at 160.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11561,7 +11662,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 163.83 148.59 0)
+		(at 163.83 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11572,7 +11673,7 @@
 		(fields_autoplaced yes)
 		(uuid "9da16c2b-c1dd-405e-963d-aa935cbd4da0")
 		(property "Reference" "C8"
-			(at 167.64 147.3199 0)
+			(at 162.5599 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11583,7 +11684,7 @@
 			)
 		)
 		(property "Value" "100nFC"
-			(at 167.64 149.8599 0)
+			(at 165.0999 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11594,7 +11695,7 @@
 			)
 		)
 		(property "Footprint" "DDC0006A_N"
-			(at 164.7952 152.4 0)
+			(at 167.64 136.1948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11605,7 +11706,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 148.59 0)
+			(at 163.83 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11616,7 +11717,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 163.83 148.59 0)
+			(at 163.83 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
