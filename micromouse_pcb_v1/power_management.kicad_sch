@@ -570,6 +570,147 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x01_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Socket"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x02_Socket"
 			(pin_names
 				(offset 1.016)
@@ -6120,7 +6261,7 @@
 	)
 	(rectangle
 		(start 17.78 120.65)
-		(end 139.7 207.01)
+		(end 143.51 207.01)
 		(stroke
 			(width 0)
 			(type default)
@@ -6143,8 +6284,8 @@
 		(uuid "27c46b1e-04b2-4db2-8cc6-51f3d2527fc4")
 	)
 	(rectangle
-		(start 204.47 19.05)
-		(end 334.01 50.8)
+		(start 203.2 19.05)
+		(end 339.09 50.8)
 		(stroke
 			(width 0)
 			(type default)
@@ -6191,8 +6332,8 @@
 		(uuid "aa11e6d9-6fa8-4813-872d-0cdcf460a50e")
 	)
 	(rectangle
-		(start 204.47 55.88)
-		(end 334.01 87.63)
+		(start 203.2 55.88)
+		(end 339.09 87.63)
 		(stroke
 			(width 0)
 			(type default)
@@ -6257,7 +6398,7 @@
 	)
 	(text "5v buck converter\n"
 		(exclude_from_sim no)
-		(at 213.106 18.288 0)
+		(at 211.836 18.288 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6267,7 +6408,7 @@
 	)
 	(text "3v buck converter\n"
 		(exclude_from_sim no)
-		(at 213.106 55.118 0)
+		(at 211.836 55.118 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7159,7 +7300,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 135.89) (xy 106.68 135.89)
+			(xy 142.24 135.89) (xy 106.68 135.89)
 		)
 		(stroke
 			(width 0)
@@ -7416,16 +7557,6 @@
 			(type default)
 		)
 		(uuid "5b481cc2-73e2-44a9-8a7e-554b566e86f1")
-	)
-	(wire
-		(pts
-			(xy 115.57 158.75) (xy 121.92 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e026a42-1e29-45a4-a3de-b4a90167a79d")
 	)
 	(wire
 		(pts
@@ -7699,7 +7830,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 170.18) (xy 138.43 170.18)
+			(xy 132.08 170.18) (xy 142.24 170.18)
 		)
 		(stroke
 			(width 0)
@@ -8059,7 +8190,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 38.1) (xy 180.34 38.1)
+			(xy 168.91 38.1) (xy 182.88 38.1)
 		)
 		(stroke
 			(width 0)
@@ -8499,7 +8630,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 170.18) (xy 138.43 135.89)
+			(xy 142.24 170.18) (xy 142.24 135.89)
 		)
 		(stroke
 			(width 0)
@@ -8607,16 +8738,6 @@
 		)
 		(uuid "ff59c394-1b4e-422b-a4dd-c67d79dbb33c")
 	)
-	(label "+5v"
-		(at 328.93 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0ffdb40f-bddb-42da-b3ef-db3cfd5e0942")
-	)
 	(label "chargeBATT"
 		(at 123.19 151.13 0)
 		(effects
@@ -8626,16 +8747,6 @@
 			(justify left bottom)
 		)
 		(uuid "209f4d7e-5cbd-46f7-9a8a-88205a0e0e37")
-	)
-	(label "protected_pwr"
-		(at 158.75 22.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2b0505d7-704d-4f6a-a983-ef217793ce12")
 	)
 	(label "LVO_ok"
 		(at 99.06 92.71 0)
@@ -8656,16 +8767,6 @@
 			(justify right bottom)
 		)
 		(uuid "50833d77-a3a6-4250-82eb-21662093f173")
-	)
-	(label "+3.3v"
-		(at 328.93 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "54aca110-75b6-4f54-9484-15cfcdf777a3")
 	)
 	(label "usbCplug?"
 		(at 67.31 130.81 0)
@@ -8697,26 +8798,6 @@
 		)
 		(uuid "ba607416-ba13-4720-9985-d33295016162")
 	)
-	(label "protected_pwr"
-		(at 107.95 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ca98cfde-970c-4ff3-9c33-0b02770acc6b")
-	)
-	(label "protected_pwr"
-		(at 219.71 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cb48b306-2324-4705-a140-b56fd7dcc170")
-	)
 	(label "LVO_ok"
 		(at 213.36 157.48 0)
 		(effects
@@ -8726,16 +8807,6 @@
 			(justify left bottom)
 		)
 		(uuid "d46d83db-6174-4991-9397-f3f40863c585")
-	)
-	(label "single F header"
-		(at 121.92 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d4b23faf-91b9-44e0-95e9-47e170de0667")
 	)
 	(label "usbCplug?"
 		(at 87.63 109.22 0)
@@ -8747,19 +8818,33 @@
 		)
 		(uuid "e306d031-9620-40a5-a02c-4ad5c1efb58a")
 	)
-	(label "protected_pwr"
-		(at 219.71 30.48 180)
+	(global_label "+5v"
+		(shape input)
+		(at 328.93 33.02 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left)
 		)
-		(uuid "fcbfc4bf-43b6-45da-bf86-8d86aad28b33")
+		(uuid "1455b500-ceeb-46ee-81e4-a121554d1525")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 335.6647 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "ADC GPIO 33"
 		(shape output)
-		(at 180.34 38.1 0)
+		(at 182.88 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8769,7 +8854,7 @@
 		)
 		(uuid "26f431e4-c64c-4048-adcd-6df2176ca1e2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.7833 38.1 0)
+			(at 198.3233 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8778,6 +8863,78 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "protected pwr"
+		(shape input)
+		(at 158.75 22.86 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "37ce2a34-ca64-458d-89ed-9c7ca2ed602a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 174.9189 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "protected pwr"
+		(shape input)
+		(at 107.95 27.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ee3bcb9-f190-4f8c-869a-7514d6168204")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.1189 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "protected pwr"
+		(shape input)
+		(at 219.71 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b7a22cf-c302-4d23-bd48-b28ca982adf5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.5411 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -8794,6 +8951,54 @@
 		(uuid "a6882813-c2aa-4e32-84b8-2e0060ad3e39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 133.8724 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3.3v"
+		(shape input)
+		(at 328.93 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e0a7253b-69bc-4cf3-a6d3-f0392fb5e503")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 337.479 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "protected pwr"
+		(shape input)
+		(at 219.71 30.48 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ff10a69b-426b-44a4-b821-2b1b669fad1f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.5411 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11392,6 +11597,85 @@
 			(project "micromouse_pcb_v1"
 				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 120.65 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55a4e7ec-678e-48c1-805e-85d4de6a4702")
+		(property "Reference" "J5"
+			(at 121.92 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 121.92 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 120.65 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a4c637c-1a8a-438d-9eb1-f5250e7388fe")
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
+					(reference "J5")
 					(unit 1)
 				)
 			)

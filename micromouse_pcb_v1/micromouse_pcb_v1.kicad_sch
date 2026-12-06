@@ -52,8 +52,8 @@
 		)
 	)
 	(sheet
-		(at 114.3 127)
-		(size 50.8 25.4)
+		(at 58.42 86.36)
+		(size 46.99 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -66,9 +66,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "632d5978-90a5-43f3-98d9-9e457fcc1801")
-		(property "Sheetname" "sensor"
-			(at 114.3 126.2884 0)
+		(uuid "804c1312-8ff6-44be-89f6-b55ce6405b2f")
+		(property "Sheetname" "MCU"
+			(at 58.42 85.6484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -78,8 +78,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sensor.kicad_sch"
-			(at 114.3 152.9846 0)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 58.42 109.8046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98,8 +98,8 @@
 		)
 	)
 	(sheet
-		(at 50.8 88.9)
-		(size 50.8 25.4)
+		(at 113.03 123.19)
+		(size 55.88 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -112,9 +112,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "8a155164-9ff3-49ca-a556-132d396ee0cf")
-		(property "Sheetname" "power_rail"
-			(at 50.8 88.1884 0)
+		(uuid "b688a78a-ab50-4009-a62c-b1eaf5ef6d9b")
+		(property "Sheetname" "sensor rail & power rail"
+			(at 113.03 122.4784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -124,8 +124,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power_rail.kicad_sch"
-			(at 50.8 114.8846 0)
+		(property "Sheetfile" "sensor_power_rail.kicad_sch"
+			(at 113.03 147.9046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

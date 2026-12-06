@@ -490,7 +490,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -685,7 +685,7 @@
         "uuid": "659a7223-461d-4a15-8c3e-0b796e536150"
       }
     ],
-    "used_designators": "#FLG1-5,R1-14,R17-31,MOSFET1,J1-2,F1,#PWR1-16,#PWR18-31,D1-7,SW1,S1,C1-21,U1-4,L1-3,Q1-4",
+    "used_designators": "#FLG1-5,R1-14,R17-47,MOSFET1,J1-7,F1,#PWR1-16,#PWR18-57,D1-7,SW1,S1,C1-37,U1-6,L1-3,Q1-4,IC1-2",
     "variants": []
   },
   "sheets": [
@@ -698,12 +698,12 @@
       "power_management"
     ],
     [
-      "8a155164-9ff3-49ca-a556-132d396ee0cf",
-      "power_rail"
+      "b688a78a-ab50-4009-a62c-b1eaf5ef6d9b",
+      "sensor rail & power rail"
     ],
     [
-      "632d5978-90a5-43f3-98d9-9e457fcc1801",
-      "sensor"
+      "804c1312-8ff6-44be-89f6-b55ce6405b2f",
+      "MCU"
     ],
     [
       "50e11b51-c696-4b5d-a9fd-9f116baf2bd0",
