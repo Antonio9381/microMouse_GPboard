@@ -4,4 +4,5 @@
 	(lib (name "SPDT_SLW-1711575-5A-N-D") (type "KiCad") (uri "C:/Users/awooo/Documents/myfile/2026/usyd/sem2/USRC/mircomoouse/pcb/micromouseV1/microMouse_GPboard/hardware/SPDT_SLW_1711575_5A_N_D/SLW-1711575-5A-N-D.kicad_sym") (options "") (descr "Slide Switch SPDT Through Hole"))
 	(lib (name "IC COMPARATOR 1CH SOT-23-THIN") (type "KiCad") (uri "C:/Users/awooo/Documents/myfile/2026/usyd/sem2/USRC/mircomoouse/pcb/micromouseV1/microMouse_GPboard/hardware/TPS3701DDCR/KiCADv6/2026-12-05_07-28-30.kicad_sym") (options "") (descr "TPS3701DDCR"))
 	(lib (name "DRV8876PWPR") (type "KiCad") (uri "C:/Users/awooo/Documents/myfile/2026/usyd/sem2/USRC/mircomoouse/pcb/micromouseV1/microMouse_GPboard/hardware/DRV8876PWPR/DRV8876PWPR.kicad_sym") (options "") (descr "IC MOTOR DRIVER DC 5.5V 16HTSSOP"))
+	(lib (name "ESP32-DEVKITM-1") (type "KiCad") (uri "C:/Users/awooo/Documents/myfile/2026/usyd/sem2/USRC/mircomoouse/pcb/micromouseV1/microMouse_GPboard/hardware/ESP32-DEVKITM-1/ESP32-DEVKITM-1.kicad_sym") (options "") (descr ""))
 )
