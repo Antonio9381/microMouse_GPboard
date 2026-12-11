@@ -1203,7 +1203,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "Espressif Systems"
+			(property "MANUFACTURER" "Harwin"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1215,7 +1215,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MPN" "ESP32-DEVKITM-1"
+			(property "MPN" "M20-7821746"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3671,7 +3671,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Espressif Systems"
+		(property "MANUFACTURER" "Harwin"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3683,7 +3683,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "ESP32-DEVKITM-1"
+		(property "MPN" "M20-7821746"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)

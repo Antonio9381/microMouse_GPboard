@@ -8873,6 +8873,16 @@
 		)
 		(uuid "7c3e0e6e-92c0-404a-8fbe-90aecd92943a")
 	)
+	(label "BATT_RAW"
+		(at 40.64 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83480868-0306-40d5-9b50-4a5f33a921ac")
+	)
 	(label "FET source node"
 		(at 54.61 86.36 180)
 		(effects
@@ -8892,6 +8902,16 @@
 			(justify right bottom)
 		)
 		(uuid "ba607416-ba13-4720-9985-d33295016162")
+	)
+	(label "BATT_FUSED"
+		(at 52.07 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c11b92f3-a7bb-4063-8c38-5a27707ca21f")
 	)
 	(label "LVO_ok"
 		(at 213.36 157.48 0)
