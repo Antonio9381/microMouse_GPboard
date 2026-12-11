@@ -112,6 +112,17 @@
 						(type outline)
 					)
 				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
 				(polyline
 					(pts
 						(xy 1.27 0) (xy 0.8636 0)
@@ -2620,7 +2631,7 @@
 					)
 				)
 			)
-			(property "Description" "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0111xxx (TCA9534A), TSSOP-16 / SOIC-16"
+			(property "Description" "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0100xxx, TSSOP-16 / SOIC-16"
 				(at 0 -14.732 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8863,7 +8874,7 @@
 				)
 			)
 		)
-		(property "Description" "Fit shunt = 5V sensor (divider on), no shunt = 3.3V sensor"
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 36.83 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -9450,7 +9461,7 @@
 				)
 			)
 		)
-		(property "Description" "Fit shunt = 5V sensor (divider on), no shunt = 3.3V sensor"
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 53.34 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -9552,7 +9563,7 @@
 				)
 			)
 		)
-		(property "Description" "Fit shunt = 5V sensor (divider on), no shunt = 3.3V sensor"
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 71.12 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -9733,7 +9744,7 @@
 				)
 			)
 		)
-		(property "Description" "Fit shunt = 5V sensor (divider on), no shunt = 3.3V sensor"
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 20.32 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -11515,7 +11526,7 @@
 				)
 			)
 		)
-		(property "Description" "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0111xxx (TCA9534A), TSSOP-16 / SOIC-16"
+		(property "Description" "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0100xxx, TSSOP-16 / SOIC-16"
 			(at 50.8 60.452 0)
 			(hide yes)
 			(show_name no)
@@ -12177,7 +12188,7 @@
 				)
 			)
 		)
-		(property "Description" "5V sensor divider for GPIO 37 ADC4 (active when J22 shunt fitted)"
+		(property "Description" "Resistor"
 			(at 76.2 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -12609,7 +12620,7 @@
 				)
 			)
 		)
-		(property "Description" "Fit shunt = 5V sensor (divider on), no shunt = 3.3V sensor"
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 88.9 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -14242,7 +14253,7 @@
 				)
 			)
 		)
-		(property "Description" "5V sensor divider for GPIO 35 ADC2 (active when J20 shunt fitted)"
+		(property "Description" "Resistor"
 			(at 41.91 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -14346,7 +14357,7 @@
 				)
 			)
 		)
-		(property "Description" "5V sensor divider for GPIO 34 ADC1 (active when J19 shunt fitted)"
+		(property "Description" "Resistor"
 			(at 25.4 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -14607,7 +14618,7 @@
 				)
 			)
 		)
-		(property "Description" "5V sensor divider for GPIO 36 ADC3 (active when J21 shunt fitted)"
+		(property "Description" "Resistor"
 			(at 58.42 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -14837,7 +14848,7 @@
 				)
 			)
 		)
-		(property "Description" "5V sensor divider for GPIO 38 ADC5 (active when J23 shunt fitted)"
+		(property "Description" "Resistor"
 			(at 93.98 214.63 0)
 			(hide yes)
 			(show_name no)

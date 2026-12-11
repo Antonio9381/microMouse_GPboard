@@ -685,7 +685,7 @@
         "uuid": "659a7223-461d-4a15-8c3e-0b796e536150"
       }
     ],
-    "used_designators": "#FLG1-8,R1-14,R17-63,MOSFET1,J1-18,F1,#PWR1-16,#PWR18-79,D1-12,SW1,S1,C1-37,U1-11,L1-3,Q1-4,IC1-2",
+    "used_designators": "#FLG1-10,R1-14,R17-63,MOSFET1,J1-18,F1,#PWR1-16,#PWR18-79,D1-12,SW1,S1,C1-37,U1-11,L1-3,Q1-4,IC1-2",
     "variants": []
   },
   "sheets": [

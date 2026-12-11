@@ -3485,7 +3485,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Sullins Connector Solutions (qty 2)"
+		(property "MANUFACTURER" "Espressif Systems"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3497,7 +3497,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "M20-7821746"
+		(property "MPN" "ESP32-DEVKITM-1"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
