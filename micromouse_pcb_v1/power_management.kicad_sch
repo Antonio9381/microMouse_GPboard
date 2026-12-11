@@ -7335,6 +7335,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 158.75) (xy 124.46 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fc220b8-6d82-49a7-88be-b9280d4c422e")
+	)
+	(wire
+		(pts
 			(xy 68.58 171.45) (xy 74.93 171.45)
 		)
 		(stroke
@@ -12126,7 +12136,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 120.65 158.75 0)
+		(at 129.54 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12137,7 +12147,7 @@
 		(fields_autoplaced yes)
 		(uuid "55a4e7ec-678e-48c1-805e-85d4de6a4702")
 		(property "Reference" "J5"
-			(at 121.92 158.7499 0)
+			(at 130.81 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12148,7 +12158,7 @@
 			)
 		)
 		(property "Value" "BATT_BAL"
-			(at 121.92 162.5599 0)
+			(at 130.81 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12159,7 +12169,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
-			(at 120.65 158.75 0)
+			(at 129.54 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12170,7 +12180,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 158.75 0)
+			(at 129.54 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12181,7 +12191,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 120.65 158.75 0)
+			(at 129.54 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12192,7 +12202,7 @@
 			)
 		)
 		(property "Manufacturer" "Sullins Connector Solutions"
-			(at 120.65 158.75 0)
+			(at 129.54 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12203,7 +12213,7 @@
 			)
 		)
 		(property "MPN" "PPPC021LFBN-RC"
-			(at 120.65 158.75 0)
+			(at 129.54 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17111,7 +17121,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 115.57 161.29 0)
+		(at 124.46 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17122,7 +17132,7 @@
 		(fields_autoplaced yes)
 		(uuid "cce644ba-13f7-4b21-b330-e9b23c3af7ce")
 		(property "Reference" "#PWR0200"
-			(at 115.57 167.64 0)
+			(at 124.46 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17133,7 +17143,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 115.57 166.37 0)
+			(at 124.46 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17143,7 +17153,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 161.29 0)
+			(at 124.46 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17154,7 +17164,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 161.29 0)
+			(at 124.46 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17165,7 +17175,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 115.57 161.29 0)
+			(at 124.46 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
