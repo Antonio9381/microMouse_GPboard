@@ -894,6 +894,231 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x03_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03_Socket"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
 			(pin_names
 				(offset 1.016)
@@ -4891,342 +5116,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Simulation_SPICE:PMOS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "PMOS"
-				(at 5.08 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "P-MOSFET transistor, drain/source/gate"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "PMOS"
-				(at 0 -17.145 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Type" "VDMOS"
-				(at 0 -19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=D 2=G 3=S"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "transistor PMOS P-MOS P-MOSFET simulation"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PMOS_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "PMOS_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_BJT:MMBT3904"
 			(pin_names
 				(offset 0)
@@ -6028,6 +5917,309 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_FET:AO3401A"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3401A"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-MOSFET transistor, drain/source/gate"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transistor PMOS P-MOS P-MOSFET simulation"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3401A_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3401A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -6713,6 +6905,12 @@
 		(uuid "82849158-80fc-4c44-b4c6-a670914253ac")
 	)
 	(junction
+		(at 60.96 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82dc8d87-c421-4a1c-9875-e4084124ac16")
+	)
+	(junction
 		(at 285.75 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6723,12 +6921,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85fcd2b0-a116-4082-af6a-db4893cd0dd7")
-	)
-	(junction
-		(at 62.23 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "877a53c5-7306-43b0-aafc-5c3f35bafc16")
 	)
 	(junction
 		(at 115.57 151.13)
@@ -6755,28 +6947,22 @@
 		(uuid "8f7a6055-62b2-4722-892a-61ca8f374cc7")
 	)
 	(junction
-		(at 66.04 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8feb5fe4-acd0-498a-aa6f-dcad9e0c0ed9")
-	)
-	(junction
 		(at 58.42 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a5a6893e-9f16-42ae-ae3e-b11887c67416")
 	)
 	(junction
+		(at 68.58 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae28464b-2f73-446c-ab68-b10d4fb535f0")
+	)
+	(junction
 		(at 57.15 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b2466a47-c8e3-4ca4-a85a-afb8cb5b104d")
-	)
-	(junction
-		(at 57.15 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4e0ce35-e016-4d07-b6f0-91b57522b6d4")
 	)
 	(junction
 		(at 71.12 27.94)
@@ -7031,16 +7217,6 @@
 			(type default)
 		)
 		(uuid "0c2dcc65-f18c-4d7b-a019-1968ac1a0380")
-	)
-	(wire
-		(pts
-			(xy 67.31 86.36) (xy 66.04 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ec15c89-e021-4d4a-aad2-88ad5877fc4d")
 	)
 	(wire
 		(pts
@@ -7774,16 +7950,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 109.22) (xy 62.23 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84dbac77-e3f7-4cb3-a778-759110111a8f")
-	)
-	(wire
-		(pts
 			(xy 57.15 134.62) (xy 62.23 134.62)
 		)
 		(stroke
@@ -8224,6 +8390,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 171.45) (xy 68.58 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c20b236b-87fd-42c7-810f-042c814d5aa2")
+	)
+	(wire
+		(pts
 			(xy 274.32 33.02) (xy 285.75 33.02)
 		)
 		(stroke
@@ -8261,6 +8437,16 @@
 			(type default)
 		)
 		(uuid "cb93de9d-ecaf-42af-aff0-efce0b276eef")
+	)
+	(wire
+		(pts
+			(xy 60.96 171.45) (xy 60.96 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc87e838-b9ed-4f14-b277-891de3b160fd")
 	)
 	(wire
 		(pts
@@ -8331,16 +8517,6 @@
 			(type default)
 		)
 		(uuid "d2130452-96ed-49d2-832d-c57a8e3d017e")
-	)
-	(wire
-		(pts
-			(xy 67.31 86.36) (xy 67.31 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d34da6be-f531-4561-a48c-53812d52f86c")
 	)
 	(wire
 		(pts
@@ -8712,6 +8888,16 @@
 		)
 		(uuid "d46d83db-6174-4991-9397-f3f40863c585")
 	)
+	(label "LVO_ok"
+		(at 63.5 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dbda6236-00f2-4aaa-a10b-0ea39fa04bb9")
+	)
 	(label "usbCplug?"
 		(at 87.63 109.22 0)
 		(effects
@@ -8948,7 +9134,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 229.5652 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -8971,6 +9157,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 228.6 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 228.6 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 228.6 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9030,7 +9238,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 109.982 186.69 90)
 			(hide yes)
 			(show_name no)
@@ -9053,6 +9261,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 111.76 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 111.76 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 111.76 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -9111,7 +9341,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 291.7952 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9134,6 +9364,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 290.83 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 290.83 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MOQNNNE"
 			(at 290.83 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9217,6 +9469,28 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+			(at 76.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 76.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MMBT3904LT1G"
 			(at 76.2 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9378,7 +9652,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 291.7952 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -9411,6 +9685,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 290.83 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MOQNNNE"
+			(at 290.83 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7a964910-e5b3-4907-aed1-d7c89e4a80d2")
 		)
@@ -9427,8 +9723,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 31.75 49.53 270)
+		(lib_id "Device:D_Zener")
+		(at 31.75 49.53 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9449,7 +9745,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "BZT52C15"
 			(at 34.29 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9460,7 +9756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 31.75 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9493,6 +9789,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 31.75 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Device" "D"
 			(at 31.75 49.53 0)
 			(hide yes)
@@ -9515,7 +9822,7 @@
 				)
 			)
 		)
-		(property "MPN" "BZT52C15"
+		(property "MPN" "BZT52C15-7-F"
 			(at 31.75 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -9652,7 +9959,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 257.81 38.862 90)
 			(hide yes)
 			(show_name no)
@@ -9675,6 +9982,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 257.81 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 257.81 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0713K7L"
 			(at 257.81 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9888,7 +10217,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 106.68 162.052 90)
 			(hide yes)
 			(show_name no)
@@ -9911,6 +10240,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 106.68 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 106.68 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0739RL"
 			(at 106.68 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -9981,7 +10332,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 83.312 102.87 90)
 			(hide yes)
 			(show_name no)
@@ -10004,6 +10355,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 85.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 85.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
 			(at 85.09 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10097,6 +10470,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 62.23 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MMBT3906LT1G"
+			(at 62.23 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Device" "PNP"
 			(at 62.23 104.14 0)
 			(hide yes)
@@ -10132,88 +10527,6 @@
 			(project "micromouse_pcb_v1"
 				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 57.15 105.41 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1dbd6dce-8de2-4bca-a572-5a7305733092")
-		(property "Reference" "R15"
-			(at 54.61 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100kR"
-			(at 54.61 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 58.928 105.41 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 57.15 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "19bfda6b-95a8-4987-8750-2a29d838939d")
-		)
-		(pin "1"
-			(uuid "574a3f81-451d-4682-b43e-7b98e991c941")
-		)
-		(instances
-			(project "micromouse_pcb_v1"
-				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
-					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -10487,7 +10800,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 300.482 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -10510,6 +10823,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 302.26 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 302.26 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
 			(at 302.26 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10882,7 +11217,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 99.822 186.69 90)
 			(hide yes)
 			(show_name no)
@@ -10905,6 +11240,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 101.6 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 101.6 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0730K1L"
 			(at 101.6 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -11042,7 +11399,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 314.6552 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -11065,6 +11422,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 313.69 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 313.69 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603FRNPO9BN750"
 			(at 313.69 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11121,7 +11500,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 62.23 73.152 90)
 			(hide yes)
 			(show_name no)
@@ -11144,6 +11523,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 62.23 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 62.23 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
 			(at 62.23 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11202,7 +11603,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 65.532 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -11225,6 +11626,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 67.31 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 67.31 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-072K2L"
 			(at 67.31 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11282,7 +11705,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 106.68 163.068 90)
 			(hide yes)
 			(show_name no)
@@ -11305,6 +11728,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 106.68 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 106.68 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07300RL"
 			(at 106.68 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -11364,7 +11809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 300.482 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -11387,6 +11832,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 302.26 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 302.26 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
 			(at 302.26 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11444,7 +11911,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
 			(at 186.69 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11469,6 +11936,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 186.69 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 186.69 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS3701DDCR"
 			(at 186.69 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11507,7 +11996,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
+		(lib_id "Connector:Conn_01x02_Socket")
 		(at 120.65 158.75 0)
 		(unit 1)
 		(body_style 1)
@@ -11519,7 +12008,7 @@
 		(fields_autoplaced yes)
 		(uuid "55a4e7ec-678e-48c1-805e-85d4de6a4702")
 		(property "Reference" "J5"
-			(at 121.92 157.4799 0)
+			(at 121.92 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11529,8 +12018,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
-			(at 121.92 160.0199 0)
+		(property "Value" "BATT_BAL"
+			(at 121.92 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11540,7 +12029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 120.65 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -11562,7 +12051,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
+		(property "Description" "Battery balance socket: 1 = cell midpoint, 2 = GND"
+			(at 120.65 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
+			(at 120.65 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PPPC021LFBN-RC"
 			(at 120.65 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -11575,6 +12086,9 @@
 		)
 		(pin "1"
 			(uuid "1a4c637c-1a8a-438d-9eb1-f5250e7388fe")
+		)
+		(pin "2"
+			(uuid "6dba799c-937e-4416-b7d8-c3a06f2e9e74")
 		)
 		(instances
 			(project "micromouse_pcb_v1"
@@ -11607,7 +12121,7 @@
 				)
 			)
 		)
-		(property "Value" "1uHL"
+		(property "Value" "1uH"
 			(at 101.6 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11617,7 +12131,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+		(property "Footprint" "micromouse_parts:L_Bourns_SRP5030T"
 			(at 99.06 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11640,6 +12154,28 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 99.06 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 99.06 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SRP5030T-1R0M"
 			(at 99.06 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11699,7 +12235,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 169.8752 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -11722,6 +12258,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 168.91 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 168.91 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 168.91 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11779,7 +12337,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 187.96 138.938 90)
 			(hide yes)
 			(show_name no)
@@ -11802,6 +12360,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 187.96 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 187.96 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071ML"
 			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -11939,7 +12519,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 90.678 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -11962,6 +12542,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12021,7 +12623,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 113.792 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -12044,6 +12646,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 115.57 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 115.57 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071ML"
 			(at 115.57 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12112,7 +12736,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 82.55 197.358 90)
 			(hide yes)
 			(show_name no)
@@ -12135,6 +12759,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 82.55 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 82.55 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 82.55 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -12271,7 +12917,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 120.65 174.2948 0)
 			(hide yes)
 			(show_name no)
@@ -12294,6 +12940,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 124.46 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 124.46 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E475KE11D"
 			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12385,6 +13053,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 251.46 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS54202DDCR"
+			(at 251.46 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "46148c75-ed94-415d-b79a-e3413f68b4a0")
 		)
@@ -12434,7 +13124,7 @@
 				)
 			)
 		)
-		(property "Value" "PTC fuse"
+		(property "Value" "PTC 5A"
 			(at 45.72 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12444,7 +13134,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_2920_7451Metric"
 			(at 50.8 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12478,7 +13168,18 @@
 				)
 			)
 		)
-		(property "MPN" "SMDC300F/24-2"
+		(property "Manufacturer" "YAGEO"
+			(at 45.72 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMD2920B500TF/16"
 			(at 45.72 27.94 90)
 			(hide yes)
 			(show_name no)
@@ -12594,6 +13295,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 64.77 182.88 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b9de0df-6e58-4c10-bdf1-89a32c58b0e9")
+		(property "Reference" "C38"
+			(at 64.77 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22uF"
+			(at 64.77 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 60.96 181.9148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 64.77 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 64.77 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MOQNNNE"
+			(at 64.77 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "62807553-17e8-4b02-8cf5-389920d5c186")
+		)
+		(pin "1"
+			(uuid "488b4d05-a1d8-40e1-bb6c-028afa4005de")
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148")
 		(at 85.09 80.01 180)
 		(unit 1)
@@ -12615,7 +13419,7 @@
 				)
 			)
 		)
-		(property "Value" "diode"
+		(property "Value" "1N4148W"
 			(at 85.09 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12625,7 +13429,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 85.09 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12658,6 +13462,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 85.09 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Device" "D"
 			(at 85.09 80.01 0)
 			(hide yes)
@@ -12680,7 +13495,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148"
+		(property "MPN" "1N4148W-7-F"
 			(at 85.09 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -12771,6 +13586,28 @@
 			)
 		)
 		(property "Description" "I2C Controlled 2-Cell (Li-Ion / Li-Polymer), 2A boost-mode battery charger with cell balancing for USB input, 3.9..6.2V VBUS, 3.4..4.6V charge voltage regulation range (per cell), 1.5 MHz, VQFN-24"
+			(at 85.09 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 85.09 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BQ25887RGER"
 			(at 85.09 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -12978,7 +13815,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 314.6552 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -13001,6 +13838,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 313.69 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 313.69 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN560"
 			(at 313.69 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13057,7 +13916,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 187.96 184.658 90)
 			(hide yes)
 			(show_name no)
@@ -13080,6 +13939,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 187.96 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 187.96 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-077M5L"
 			(at 187.96 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -13217,7 +14098,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 100.0252 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -13240,6 +14121,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 99.06 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 99.06 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B473KB8NNNC"
 			(at 99.06 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -13322,6 +14225,18 @@
 			)
 		)
 		(property "Description" "Switch Slide ON ON SPDT Raised Slide 0.3A 50VDC 10000Cycles PC Pins Thru-Hole"
+			(at 73.66 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer" "Same Sky"
 			(at 73.66 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -13492,7 +14407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 162.052 163.83 90)
 			(hide yes)
 			(show_name no)
@@ -13515,6 +14430,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 163.83 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 163.83 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0747KL"
 			(at 163.83 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -13574,7 +14511,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 110.7948 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -13597,6 +14534,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 111.76 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 111.76 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 111.76 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -13654,7 +14613,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 82.55 196.342 90)
 			(hide yes)
 			(show_name no)
@@ -13677,6 +14636,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 82.55 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 82.55 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 82.55 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -13736,7 +14717,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 222.5548 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -13759,6 +14740,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 223.52 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -13843,6 +14846,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 58.42 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Siliconix"
 			(at 58.42 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -14017,7 +15031,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 53.34 144.272 90)
 			(hide yes)
 			(show_name no)
@@ -14040,6 +15054,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 53.34 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 53.34 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-075K1L"
 			(at 53.34 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -14099,7 +15135,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 167.64 136.1948 0)
 			(hide yes)
 			(show_name no)
@@ -14122,6 +15158,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 163.83 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 163.83 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 163.83 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -14169,7 +15227,7 @@
 				)
 			)
 		)
-		(property "Value" "10uHL"
+		(property "Value" "10uH"
 			(at 270.51 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14179,7 +15237,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "micromouse_parts:L_Bourns_SRN6045TA"
 			(at 270.51 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -14202,6 +15260,28 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 270.51 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 270.51 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SRN6045TA-100M"
 			(at 270.51 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -14507,7 +15587,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 26.162 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -14540,6 +15620,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 27.94 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 27.94 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0666fabf-31ec-4fcd-82c0-9de156802df3")
 		)
@@ -14556,7 +15658,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ16A")
+		(lib_id "Device:D_Zener")
 		(at 101.6 34.29 270)
 		(unit 1)
 		(body_style 1)
@@ -14578,7 +15680,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TVS diode"
+		(property "Value" "SMBJ10A"
 			(at 104.14 35.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14589,7 +15691,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 96.52 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -14611,7 +15713,18 @@
 				)
 			)
 		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 16.0Vr, SMA(DO-214AC)"
+		(property "Description" "TVS diode 10V standoff, unidirectional, SMB"
+			(at 101.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
 			(at 101.6 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -14693,7 +15806,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 103.378 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -14716,6 +15829,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 101.6 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 101.6 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-075K23L"
 			(at 101.6 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -14774,7 +15909,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OptoDevice:Everlight_ITR9608-F"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 67.31 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14797,6 +15932,28 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 67.31 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 67.31 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C171KRKT"
 			(at 67.31 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14867,7 +16024,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:Vishay_PowerPAK_1212-8_Single"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 156.972 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -14890,6 +16047,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 158.75 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 158.75 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0733KL"
 			(at 158.75 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14949,7 +16128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 65.532 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -14972,6 +16151,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 67.31 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 67.31 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -15110,7 +16311,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 284.7848 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15133,6 +16334,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 285.75 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 285.75 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MOQNNNE"
 			(at 285.75 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -15192,7 +16415,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 156.972 44.45 90)
 			(hide yes)
 			(show_name no)
@@ -15215,6 +16438,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 158.75 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 158.75 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -15342,7 +16587,7 @@
 				)
 			)
 		)
-		(property "Value" "44uFC"
+		(property "Value" "22uF"
 			(at 64.77 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15352,7 +16597,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.96 170.4848 0)
 			(hide yes)
 			(show_name no)
@@ -15375,6 +16620,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 64.77 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 64.77 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MOQNNNE"
 			(at 64.77 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -15714,6 +16981,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 115.57 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cce644ba-13f7-4b21-b330-e9b23c3af7ce")
+		(property "Reference" "#PWR0200"
+			(at 115.57 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c2e1812-d426-4778-b4b3-221328fed3e1")
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
+					(reference "#PWR0200")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 270.51 69.85 90)
 		(mirror x)
@@ -15735,7 +17080,7 @@
 				)
 			)
 		)
-		(property "Value" "10uHL"
+		(property "Value" "10uH"
 			(at 270.51 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15745,7 +17090,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "micromouse_parts:L_Bourns_SRN6045TA"
 			(at 270.51 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -15768,6 +17113,28 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 270.51 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 270.51 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SRN6045TA-100M"
 			(at 270.51 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -15838,7 +17205,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 222.5548 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -15861,6 +17228,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 223.52 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 223.52 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 223.52 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -15952,6 +17341,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 251.46 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS54202DDCR"
+			(at 251.46 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c9f971b0-123d-4004-bf0f-7731e41c47e6")
 		)
@@ -16000,7 +17411,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Zener"
+		(property "Value" "BZT52C15"
 			(at 62.23 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16010,7 +17421,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:Littelfuse_PolyZen-LS"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 62.23 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16043,7 +17454,18 @@
 				)
 			)
 		)
-		(property "MPN" "BZT52C15"
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BZT52C15-7-F"
 			(at 62.23 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16139,6 +17561,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 91.44 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002LT1G"
+			(at 91.44 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f7cce908-422c-4bb0-ac69-d801ed82496b")
 		)
@@ -16191,7 +17635,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 96.2152 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -16214,6 +17658,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 95.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 95.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 95.25 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -16349,7 +17815,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 157.48 160.9852 0)
 			(hide yes)
 			(show_name no)
@@ -16372,6 +17838,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 153.67 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 153.67 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KA8NNNC"
 			(at 153.67 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16429,7 +17917,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 257.81 75.692 90)
 			(hide yes)
 			(show_name no)
@@ -16452,6 +17940,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 257.81 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 257.81 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0722K1L"
 			(at 257.81 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -16509,7 +18019,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 53.34 145.288 90)
 			(hide yes)
 			(show_name no)
@@ -16532,6 +18042,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 53.34 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 53.34 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-075K1L"
 			(at 53.34 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -16579,7 +18111,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_14P"
+		(property "Value" "USB-C (USB4105-GF-A)"
 			(at 34.29 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16589,7 +18121,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 38.1 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -16612,6 +18144,28 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+			(at 34.29 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "GCT"
+			(at 34.29 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "USB4105-GF-A"
 			(at 34.29 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -16710,7 +18264,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 165.608 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -16733,6 +18287,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 163.83 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 163.83 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07715KL"
 			(at 163.83 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16870,7 +18446,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 267.6652 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -16893,6 +18469,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 266.7 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 266.7 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 266.7 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16982,7 +18580,18 @@
 				)
 			)
 		)
-		(property "MPN" "DFT-XT30UPB-M30.G.Y"
+		(property "Manufacturer" "Amass (not on Digi-Key)"
+			(at 31.75 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XT30UPB-M"
 			(at 31.75 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17053,7 +18662,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 229.5652 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -17076,6 +18685,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 228.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 228.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 228.6 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -17114,7 +18745,7 @@
 		(dnp no)
 		(uuid "f4b966db-dc8b-425b-9b81-658c5cb078f9")
 		(property "Reference" "R9"
-			(at 66.04 176.5299 0)
+			(at 73.152 177.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17125,7 +18756,7 @@
 			)
 		)
 		(property "Value" "820R"
-			(at 72.39 179.0699 0)
+			(at 73.66 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17135,7 +18766,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.152 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -17158,6 +18789,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 74.93 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 74.93 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07820RL"
 			(at 74.93 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -17217,7 +18870,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 267.6652 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -17240,6 +18893,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 266.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 266.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 266.7 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -17299,7 +18974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 58.1152 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -17322,6 +18997,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 57.15 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 57.15 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KA8NNNC"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -17379,7 +19076,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OptoDevice:Everlight_ITR9608-F"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 157.48 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -17402,6 +19099,28 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 157.48 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 157.48 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C171GKT"
 			(at 157.48 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -17548,7 +19267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 175.26 79.248 90)
 			(hide yes)
 			(show_name no)
@@ -17571,6 +19290,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 175.26 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 175.26 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 175.26 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -17774,7 +19515,7 @@
 				)
 			)
 		)
-		(property "Value" "47kR"
+		(property "Value" "1k"
 			(at 67.31 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17784,7 +19525,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 67.31 110.998 90)
 			(hide yes)
 			(show_name no)
@@ -17807,6 +19548,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 67.31 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 67.31 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 67.31 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17945,7 +19708,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A_N"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 284.7848 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -17978,6 +19741,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 285.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MOQNNNE"
+			(at 285.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "067a8928-2898-45f5-90eb-67b9aeaa8647")
 		)
@@ -17994,7 +19779,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:PMOS")
+		(lib_id "Transistor_FET:AO3401A")
 		(at 38.1 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -18016,7 +19801,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PMOS"
+		(property "Value" "AO3407A"
 			(at 44.45 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18027,7 +19812,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-24_W7.62mm"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 43.18 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -18049,7 +19834,7 @@
 				)
 			)
 		)
-		(property "Description" "P-MOSFET transistor, drain/source/gate"
+		(property "Description" "P-MOSFET -30V SOT-23 (pin 1 G, 2 S, 3 D)"
 			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -18060,30 +19845,8 @@
 				)
 			)
 		)
-		(property "Sim.Device" "PMOS"
-			(at 38.1 62.865 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 38.1 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 38.1 60.96 0)
+		(property "Manufacturer" "UMW"
+			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18104,13 +19867,13 @@
 				)
 			)
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "9a98a74f-1c5f-4e50-8566-23c5afacc56e")
 		)
-		(pin "1"
+		(pin "3"
 			(uuid "49046b31-55d6-4562-9720-6bc7ab740d4c")
 		)
-		(pin "3"
+		(pin "2"
 			(uuid "40fb4d12-b0fb-4ac0-bddf-aea938d49f86")
 		)
 		(instances
@@ -18235,7 +19998,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 113.792 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -18258,6 +20021,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 115.57 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 115.57 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071ML"
 			(at 115.57 162.56 0)
 			(hide yes)
 			(show_name no)

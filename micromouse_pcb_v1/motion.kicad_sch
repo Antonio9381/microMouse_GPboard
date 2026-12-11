@@ -2622,7 +2622,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 237.49 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2645,6 +2645,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 237.49 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
+			(at 237.49 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PPPC021LFBN-RC"
 			(at 237.49 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2849,7 +2871,7 @@
 				)
 			)
 		)
-		(property "Value" "1.3kR"
+		(property "Value" "1.65k"
 			(at 175.26 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2859,7 +2881,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 180.848 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -2881,7 +2903,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "IPROPI resistor: ITRIP = 3.3V / (1.65k x 1mA/A) = 2.0A"
+			(at 179.07 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 179.07 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071K65L"
 			(at 179.07 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3020,7 +3064,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 175.5648 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -3043,6 +3087,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 176.53 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 176.53 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 176.53 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3335,7 +3401,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 232.41 60.6552 0)
 			(hide yes)
 			(show_name no)
@@ -3358,6 +3424,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 236.22 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 236.22 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B223KB8NNNC"
 			(at 236.22 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3440,6 +3528,18 @@
 			)
 		)
 		(property "Description" "40-V, 3.5-A H-bridge motor driver with integrated current sensing &amp; current-sense feedback"
+			(at 212.09 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 212.09 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3688,6 +3788,18 @@
 				(justify bottom)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 81.28 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/drv8876"
 			(at 81.28 54.61 0)
 			(hide yes)
@@ -3890,7 +4002,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 38.4048 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3913,6 +4025,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 39.37 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 39.37 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 39.37 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4040,7 +4174,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "220uF C_Polarized"
+		(property "Value" "220uF 16V"
 			(at 105.41 83.4389 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4051,7 +4185,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 100.6348 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4074,6 +4208,28 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EEE-FK1C221XP"
 			(at 101.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4121,7 +4277,7 @@
 				)
 			)
 		)
-		(property "Value" "1.3kR"
+		(property "Value" "1.65k"
 			(at 44.45 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4131,7 +4287,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 50.038 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -4153,7 +4309,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "IPROPI resistor: ITRIP = 3.3V / (1.65k x 1mA/A) = 2.0A"
+			(at 48.26 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 48.26 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071K65L"
 			(at 48.26 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4291,7 +4469,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 106.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -4314,6 +4492,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 106.68 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
+			(at 106.68 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PPPC021LFBN-RC"
 			(at 106.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -4450,7 +4650,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 50.8 35.2552 0)
 			(hide yes)
 			(show_name no)
@@ -4473,6 +4673,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 54.61 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4609,7 +4831,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 101.6 60.6552 0)
 			(hide yes)
 			(show_name no)
@@ -4632,6 +4854,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 105.41 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 105.41 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B223KB8NNNC"
 			(at 105.41 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4691,7 +4935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 51.7652 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -4714,6 +4958,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 50.8 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -4762,7 +5028,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "220uF C_Polarized"
+		(property "Value" "220uF 16V"
 			(at 236.22 83.4389 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4773,7 +5039,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 231.4448 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4796,6 +5062,28 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 232.41 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 232.41 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EEE-FK1C221XP"
 			(at 232.41 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4855,7 +5143,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 44.7548 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -4878,6 +5166,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 45.72 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 45.72 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 45.72 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5013,7 +5323,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 181.61 35.2552 0)
 			(hide yes)
 			(show_name no)
@@ -5036,6 +5346,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 185.42 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 185.42 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 185.42 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5329,7 +5661,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 40.64 51.562 90)
 			(hide yes)
 			(show_name no)
@@ -5352,6 +5684,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 40.64 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 40.64 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 40.64 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5490,7 +5844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 169.2148 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5513,6 +5867,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 170.18 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 170.18 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 170.18 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5572,7 +5948,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 171.45 51.562 90)
 			(hide yes)
 			(show_name no)
@@ -5595,6 +5971,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 171.45 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 171.45 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 171.45 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5733,7 +6131,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 182.5752 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -5756,6 +6154,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 181.61 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 181.61 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 181.61 27.94 0)
 			(hide yes)
 			(show_name no)
