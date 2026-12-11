@@ -2335,6 +2335,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 161.29) (xy 43.18 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c0df6fa-2012-41a0-aa22-b15ad614db59")
+	)
+	(wire
+		(pts
 			(xy 43.18 146.05) (xy 50.8 146.05)
 		)
 		(stroke
@@ -2352,6 +2362,26 @@
 			(type default)
 		)
 		(uuid "1c3be26d-9370-443c-ae4c-b8c13e7aa85b")
+	)
+	(wire
+		(pts
+			(xy 91.44 163.83) (xy 97.79 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d1bd0ad-9b3c-4748-abe0-1a27208bb4e0")
+	)
+	(wire
+		(pts
+			(xy 91.44 138.43) (xy 97.79 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24dba1f1-3fbe-489e-8893-31defde56338")
 	)
 	(wire
 		(pts
@@ -2412,6 +2442,16 @@
 			(type default)
 		)
 		(uuid "39202014-a4cd-48ba-8f26-f04a80fc5838")
+	)
+	(wire
+		(pts
+			(xy 91.44 139.7) (xy 91.44 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a7b4e02-7603-4297-a885-a8f49f1373ed")
 	)
 	(wire
 		(pts
@@ -2555,6 +2595,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 165.1) (xy 91.44 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6838cc2c-2688-4124-b3d3-88b71f0a4731")
+	)
+	(wire
+		(pts
 			(xy 43.18 154.94) (xy 43.18 153.67)
 		)
 		(stroke
@@ -2675,6 +2725,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 161.29) (xy 43.18 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9499a959-f60e-4724-8e4a-35c73c94ace8")
+	)
+	(wire
+		(pts
 			(xy 50.8 135.89) (xy 50.8 137.16)
 		)
 		(stroke
@@ -2735,6 +2795,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 154.94) (xy 91.44 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa055482-1191-4b7d-b886-8f5ce5247514")
+	)
+	(wire
+		(pts
 			(xy 43.18 152.4) (xy 43.18 151.13)
 		)
 		(stroke
@@ -2742,6 +2812,16 @@
 			(type default)
 		)
 		(uuid "aa9b16a5-64a9-45a9-91f1-9903537aa037")
+	)
+	(wire
+		(pts
+			(xy 91.44 156.21) (xy 97.79 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6ecaf2d-2c72-456c-be0d-2220748ecb37")
 	)
 	(wire
 		(pts
@@ -2762,6 +2842,16 @@
 			(type default)
 		)
 		(uuid "bc28d462-ec6f-4770-b3c8-e2b5ba148318")
+	)
+	(wire
+		(pts
+			(xy 50.8 162.56) (xy 50.8 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd7f4773-8487-4c00-976a-4206340364b8")
 	)
 	(wire
 		(pts
@@ -3033,6 +3123,54 @@
 			)
 		)
 	)
+	(global_label "GPIO 13 ENC"
+		(shape input)
+		(at 97.79 163.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3136a13d-b4ec-427f-aea9-159345507c42")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.79 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO 19 ENC"
+		(shape input)
+		(at 97.79 138.43 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "329a24f6-07d2-45a0-9dce-6e2536b83404")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.79 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO 23 SCL2 MOSI"
 		(shape input)
 		(at 97.79 140.97 0)
@@ -3225,6 +3363,30 @@
 			)
 		)
 	)
+	(global_label "GPIO 4 ENC"
+		(shape input)
+		(at 97.79 156.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b928d936-7907-4a22-9f1c-ab8f1ba5a18a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.79 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO 22 SCL1"
 		(shape input)
 		(at 123.19 135.89 0)
@@ -3382,6 +3544,30 @@
 		(uuid "ea56dc59-d64c-4764-937a-ec21bc6e66cd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 27.6158 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO 14 ENC"
+		(shape input)
+		(at 43.18 162.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f7b42cd7-91fd-4e06-a402-16420db2dd48")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
