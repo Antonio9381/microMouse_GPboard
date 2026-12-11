@@ -3337,7 +3337,7 @@
 					)
 				)
 			)
-			(property "Footprint" "DDC0006A_N"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3595,7 +3595,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "SOIC8_NARROW"
+			(property "Footprint" "Dual PMOS:SOIC8_NARROW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8888,16 +8888,6 @@
 		)
 		(uuid "d46d83db-6174-4991-9397-f3f40863c585")
 	)
-	(label "LVO_ok"
-		(at 63.5 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dbda6236-00f2-4aaa-a10b-0ea39fa04bb9")
-	)
 	(label "usbCplug?"
 		(at 87.63 109.22 0)
 		(effects
@@ -9724,7 +9714,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 31.75 49.53 90)
+		(at 31.75 49.53 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -12950,7 +12940,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12961,7 +12951,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R61E475KE11D"
+		(property "MPN" "CL10A475KA8NQNC"
 			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -13168,7 +13158,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Littelfuse"
 			(at 45.72 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13179,7 +13169,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMD2920B500TF/16"
+		(property "MPN" "2920L500/16MR"
 			(at 45.72 27.94 90)
 			(hide yes)
 			(show_name no)
@@ -15281,7 +15271,7 @@
 				)
 			)
 		)
-		(property "MPN" "SRN6045TA-100M"
+		(property "MPN" "SRN6045-100M"
 			(at 270.51 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -17134,7 +17124,7 @@
 				)
 			)
 		)
-		(property "MPN" "SRN6045TA-100M"
+		(property "MPN" "SRN6045-100M"
 			(at 270.51 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -18522,7 +18512,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -18537,7 +18527,7 @@
 				)
 			)
 		)
-		(property "Value" "Batt_xt30_M"
+		(property "Value" "BATT XT30 pigtail (hand solder)"
 			(at 32.385 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18547,7 +18537,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
+		(property "Footprint" "micromouse_parts:XT30_Pigtail_SolderPads"
 			(at 31.75 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -18591,7 +18581,7 @@
 				)
 			)
 		)
-		(property "MPN" "XT30UPB-M"
+		(property "MPN" "XT30 pigtail - hand soldered, not assembled"
 			(at 31.75 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -19515,7 +19505,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "47kR"
 			(at 67.31 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19569,7 +19559,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "RC0603FR-0747KL"
 			(at 67.31 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -20152,6 +20142,140 @@
 			(project "micromouse_pcb_v1"
 				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
 					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 67.31 86.36) (xy 66.04 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ec15c89-e021-4d4a-aad2-88ad5877fc4d")
+	)
+	(wire
+		(pts
+			(xy 57.15 109.22) (xy 62.23 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84dbac77-e3f7-4cb3-a778-759110111a8f")
+	)
+	(wire
+		(pts
+			(xy 67.31 86.36) (xy 67.31 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d34da6be-f531-4561-a48c-53812d52f86c")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 105.41 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1dbd6dce-8de2-4bca-a572-5a7305733092")
+		(property "Reference" "R15"
+			(at 54.61 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100kR"
+			(at 54.61 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.928 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 57.15 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 57.15 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 57.15 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "19bfda6b-95a8-4987-8750-2a29d838939d")
+		)
+		(pin "1"
+			(uuid "574a3f81-451d-4682-b43e-7b98e991c941")
+		)
+		(instances
+			(project "micromouse_pcb_v1"
+				(path "/659a7223-461d-4a15-8c3e-0b796e536150/d4807ce1-162c-49c5-8453-d6fe91e5fe82"
+					(reference "R15")
 					(unit 1)
 				)
 			)

@@ -6,7 +6,7 @@
     (property "Value" "TPS3701DDCR" (id 1) (at 0 0 0)
       (effects (font (size 1.524 1.524)))
     )
-    (property "Footprint" "DDC0006A_N" (id 2) (at 0 0 0)
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27) italic) hide)
     )
     (property "Datasheet" "https://www.ti.com/lit/gpn/tps3701" (id 3) (at 0 0 0)

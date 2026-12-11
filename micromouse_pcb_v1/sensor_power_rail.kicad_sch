@@ -2620,7 +2620,7 @@
 					)
 				)
 			)
-			(property "Description" "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0100xxx, TSSOP-16 / SOIC-16"
+			(property "Description" "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0111xxx (TCA9534A), TSSOP-16 / SOIC-16"
 				(at 0 -14.732 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11482,7 +11482,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TCA9534"
+		(property "Value" "TCA9534A"
 			(at 52.9433 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11515,7 +11515,7 @@
 				)
 			)
 		)
-		(property "Description" "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0100xxx, TSSOP-16 / SOIC-16"
+		(property "Description" "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0111xxx (TCA9534A), TSSOP-16 / SOIC-16"
 			(at 50.8 60.452 0)
 			(hide yes)
 			(show_name no)
@@ -11537,7 +11537,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCA9534PWR"
+		(property "MPN" "TCA9534APWR"
 			(at 50.8 60.452 0)
 			(hide yes)
 			(show_name no)

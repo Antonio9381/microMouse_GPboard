@@ -3461,7 +3461,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" "Sullins Connector Solutions (qty 2)"
+		(property "Manufacturer" "Harwin"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3497,7 +3497,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "PPPC171LFBN-RC"
+		(property "MPN" "M20-7821746"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3871,7 +3871,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x17_P2.54mm_Vertical"
 			(at 96.52 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3894,6 +3894,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x17, script generated"
+			(at 96.52 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 96.52 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "M20-7821746"
 			(at 96.52 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4361,7 +4383,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x17_P2.54mm_Vertical"
 			(at 45.72 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4384,6 +4406,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x17, script generated"
+			(at 45.72 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 45.72 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "M20-7821746"
 			(at 45.72 147.32 0)
 			(hide yes)
 			(show_name no)
