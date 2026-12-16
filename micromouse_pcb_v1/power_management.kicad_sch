@@ -8884,12 +8884,12 @@
 		(uuid "7c3e0e6e-92c0-404a-8fbe-90aecd92943a")
 	)
 	(label "BATT_RAW"
-		(at 40.64 38.1 90)
+		(at 40.64 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "83480868-0306-40d5-9b50-4a5f33a921ac")
 	)
@@ -16816,7 +16816,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c24f85a3-2958-482b-b961-7d62b8653713")
 		(property "Reference" "#PWR01"
 			(at 36.83 39.37 0)
@@ -16830,13 +16829,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 36.83 38.1 0)
+			(at 31.242 33.782 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -18676,7 +18676,7 @@
 				)
 			)
 		)
-		(property "Value" "BATT XT30 pigtail (hand solder)"
+		(property "Value" "BATT XT30 pigtail"
 			(at 32.385 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)

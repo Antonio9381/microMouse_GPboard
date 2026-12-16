@@ -1,0 +1,31 @@
+(version 1)
+
+(rule "Parts mounted under the DevKit socket"
+	(severity exclusion)
+	(constraint courtyard_clearance)
+	(condition "A.Reference == 'U9' || B.Reference == 'U9'"))
+
+(rule "DevKit socket silk outline"
+	(severity exclusion)
+	(constraint silk_clearance)
+	(condition "A.memberOfFootprint('U9') || B.memberOfFootprint('U9')"))
+
+(rule "USB-C connector own pad-to-peg-hole spacing"
+	(severity exclusion)
+	(constraint hole_clearance)
+	(condition "A.memberOfFootprint('J2') && B.memberOfFootprint('J2')"))
+
+(rule "Power switch shell tab at board edge"
+	(severity exclusion)
+	(constraint edge_clearance)
+	(condition "A.memberOfFootprint('S1') || B.memberOfFootprint('S1')"))
+
+(rule "Power switch silk at board edge"
+	(severity exclusion)
+	(constraint silk_clearance)
+	(condition "A.memberOfFootprint('S1') || B.memberOfFootprint('S1')"))
+
+(rule "Adjacent footprint silk outlines"
+	(severity exclusion)
+	(constraint silk_clearance)
+	(condition "(A.memberOfFootprint('D4') && B.memberOfFootprint('R5')) || (A.memberOfFootprint('R5') && B.memberOfFootprint('D4')) || (A.memberOfFootprint('C30') && B.memberOfFootprint('D8')) || (A.memberOfFootprint('D8') && B.memberOfFootprint('C30'))"))
