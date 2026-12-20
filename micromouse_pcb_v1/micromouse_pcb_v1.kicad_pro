@@ -629,7 +629,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../production/gerbers/gerb1/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
