@@ -41,3 +41,9 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# KiCad restore backups
+_restore_backup_*/
+
+# Keep manufacturing files (overrides *.csv above)
+!production/**/*.csv

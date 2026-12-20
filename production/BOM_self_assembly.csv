@@ -1,0 +1,12 @@
+Item,Designator,Description,Qty per board,Qty for 5 boards,Notes
+1,J1,XT30 battery pigtail (male XT30 with ~10 cm 16 AWG leads),1,5,Solder leads to the J1 pads: square pad = GND (-) / round pad = + . Check polarity before first power-up
+2,"U9",2.54 mm 1x17 female header (ESP32-DevKitM-1 socket),2,10,Two rows for the DevKit; generic sockets are fine
+3,"J11,J12",2.54 mm 1x17 female header (GPIO breakout),2,10,
+4,"J9,J10,J13",2.54 mm 1x8 female header,3,15,
+5,"J14,J15,J16,J17,J18",2.54 mm 2x5 female header,5,25,
+6,"J25,J27",2.54 mm 1x6 female header,2,10,
+7,J8,2.54 mm 2x6 female header,1,5,
+8,J4,2.54 mm 1x4 female header,1,5,
+9,"J6,J7",2.54 mm 1x2 female header (motor outputs - 3 A max),2,10,
+10,-,ESP32-DevKitM-1,1,5,Plugs into U9 - antenna end over the keep-out area
+11,-,2.54 mm shunt jumpers (for J19-J23 5V/3.3V sensor select),5,25,Optional - one per analog sensor channel
