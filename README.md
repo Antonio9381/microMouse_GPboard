@@ -104,10 +104,25 @@ See `production/BOM_self_assembly.csv` (quantities given for 5 boards):
 
 Solder the DevKit sockets with a DevKit plugged in so the two 1x17 rows stay aligned.
 
+## Test points
+
+Bare 1.5 mm pads (not assembled, not in the BOM), labelled on the silkscreen:
+
+| Ref | Label | Net | Location |
+|---|---|---|---|
+| TP1 | GND | GND | Left of the DevKit, near U4 |
+| TP2 | GND | GND | Right of the DevKit, next to TP4 |
+| TP3 | VSYS | protected pwr (after switch/fuse) | Near C23, above J11 |
+| TP4 | 5V | +5v | Right of the DevKit |
+| TP5 | 3V3 | +3.3v | Left edge, near R29/R30 |
+| TP6 | CHG | charger battery node (BQ25887 BAT) | Near R10/R22 |
+
+Other probe points: battery voltage on the J1 XT30 pads, USB VBUS on C2, cell midpoint on J5 pin 2, low-voltage-cutoff output on R24.
+
 ## First power-up checklist
 
 1. With no DevKit fitted, power the XT30 from a bench supply at 7.4 V with a **100 mA current limit**.
-2. Switch S1 on. Measure **4.95 V** on the 5 V rail and **3.29 V** on the 3.3 V rail.
+2. Switch S1 on. Measure **4.95 V** at TP4 and **3.29 V** at TP5 (against TP1/TP2).
 3. Lower the supply slowly: the board should switch off at ~6.0 V and back on at ~6.9 V.
 4. Plug in USB-C: the system rails must switch off.
 5. Reverse the supply polarity briefly (current limited): nothing should power up.
