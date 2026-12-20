@@ -3096,8 +3096,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "04d6764d-a2d0-4cc1-a7af-e10f1bf70c1f")
 		(property "Reference" "J6"
@@ -4919,8 +4919,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4dcf9d69-9085-45bd-977e-b360086b20fa")
 		(property "Reference" "J25"
@@ -5399,8 +5399,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "5c7f2d91-254c-4b60-ab0d-7d5bb66e7f0b")
 		(property "Reference" "J7"
@@ -5582,8 +5582,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "64fa2ef1-1497-422c-8da2-fec33530b189")
 		(property "Reference" "J27"

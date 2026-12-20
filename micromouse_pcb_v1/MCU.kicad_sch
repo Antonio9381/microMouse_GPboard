@@ -3587,8 +3587,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "194c0edb-5199-4813-97cb-1a20bbbb29c7")
 		(property "Reference" "U9"
@@ -4031,8 +4031,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "512e19ce-7949-4052-b98f-b60568c13043")
 		(property "Reference" "J11"
@@ -4544,8 +4544,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "c59d3868-4b03-4389-9984-b640654f8619")
 		(property "Reference" "J12"
 			(at 44.958 122.936 0)
