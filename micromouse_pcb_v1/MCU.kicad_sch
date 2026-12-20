@@ -3864,7 +3864,7 @@
 				)
 			)
 		)
-		(property "Value" "B340A"
+		(property "Value" "SS34"
 			(at 37.1475 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3907,7 +3907,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "MDD (Microdiode Semiconductor)"
 			(at 36.83 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -3918,7 +3918,18 @@
 				)
 			)
 		)
-		(property "MPN" "B340A-13-F"
+		(property "MPN" "SS34"
+			(at 36.83 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8678"
 			(at 36.83 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -4317,7 +4328,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 121.92 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4328,7 +4339,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 121.92 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 121.92 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4420,7 +4442,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 121.92 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4431,7 +4453,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 121.92 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 121.92 139.7 0)
 			(hide yes)
 			(show_name no)

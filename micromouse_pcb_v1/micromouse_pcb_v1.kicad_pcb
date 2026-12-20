@@ -188,7 +188,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -201,12 +201,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "350fc2c8-f803-452c-b944-48378da4c451")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50939b17-74f1-40b3-a54e-d7b63dd5c32e")
 			(effects
 				(font
 					(size 1 1)
@@ -807,7 +820,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R7"
-			(at -2.435 0 90)
+			(at 0.3363 1.6 90)
 			(layer "F.SilkS")
 			(uuid "e95e2450-d11d-49f6-a7ee-f94440108af7")
 			(effects
@@ -862,7 +875,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -875,12 +888,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K1L"
+		(property "MPN" "0603WAF5101T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2fae7c2d-67c4-4feb-b220-7ea927026437")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8bff6fa-8a88-488e-8341-62386da1a3ff")
 			(effects
 				(font
 					(size 1 1)
@@ -1065,6 +1091,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5b18d222-ed7d-422f-8cc8-f3019180a554")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2761614"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45579bb3-055e-4ece-9919-ae3ab5308225")
 			(effects
 				(font
 					(size 1 1)
@@ -1755,7 +1794,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1768,12 +1807,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1849baa6-5b6b-4ca1-9e49-e92c3844b762")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2139a92-6d3f-48a8-9416-b6f3b764a256")
 			(effects
 				(font
 					(size 1 1)
@@ -1952,12 +2004,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e11ccc3e-a753-48e7-a285-c99d496231a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85408a41-991b-4285-8462-8d3497469f35")
 			(effects
 				(font
 					(size 1 1)
@@ -2123,7 +2188,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2136,12 +2201,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3102369-21a6-4a50-8b2e-f5cd4d02cf70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39e02ff6-d96a-4070-9736-eda5c97509db")
 			(effects
 				(font
 					(size 1 1)
@@ -2307,7 +2385,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2320,12 +2398,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "626a7829-6569-404b-bd9c-a4ab375cccc4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c8506d0-e0df-442e-bf06-fcd9b88120e3")
 			(effects
 				(font
 					(size 1 1)
@@ -2491,7 +2582,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2504,12 +2595,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d1801f55-8c84-4e4e-b4fa-a12f44870b64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f819239-e070-4764-a29f-39b32b04ea0a")
 			(effects
 				(font
 					(size 1 1)
@@ -2675,7 +2779,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2688,12 +2792,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "98a2e367-10ed-44f0-9024-f198635ea991")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12305d56-b068-4866-8f86-bbb81975ac96")
 			(effects
 				(font
 					(size 1 1)
@@ -2804,7 +2921,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R28"
-			(at 0.836 2.3955 0)
+			(at 0.636 2.3955 90)
 			(layer "F.SilkS")
 			(uuid "32caddfb-4203-41ce-83a3-36068c426b10")
 			(effects
@@ -4228,7 +4345,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4241,12 +4358,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "66feecaa-f6d4-4169-bdba-1b897c8ad9ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48f4ba41-509d-4149-858c-5f862109a834")
 			(effects
 				(font
 					(size 1 1)
@@ -4412,7 +4542,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4425,12 +4555,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071ML"
+		(property "MPN" "0603WAF1004T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ec293de8-058b-49e1-86a2-9d33692344c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a830234e-69f6-4a14-bcdc-59b8f9e753b3")
 			(effects
 				(font
 					(size 1 1)
@@ -4609,7 +4752,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4622,12 +4765,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07200KL"
+		(property "MPN" "0603WAF2003T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f899288f-af27-4b60-b284-748c8ae9d295")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25811"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cdd5689-9ac8-4d98-be98-f888f1d39430")
 			(effects
 				(font
 					(size 1 1)
@@ -4819,6 +4975,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C1622"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f237cb8-59b5-475e-9ae4-7f21473c4138")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4807ce1-162c-49c5-8453-d6fe91e5fe82/7f7aa598-a8d7-4ddd-8708-ac7cc7a36bce")
 		(sheetname "/power_management/")
@@ -4977,7 +5146,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4990,12 +5159,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5d1cc696-7dec-4041-baff-f4c3a154e127")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21b85c4d-8ede-4caa-bb8e-56d4c5e099b0")
 			(effects
 				(font
 					(size 1 1)
@@ -5106,7 +5288,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
-			(at 0 2.295 0)
+			(at 2.1666 1.913 0)
 			(layer "F.SilkS")
 			(uuid "e1dbb5b9-902f-400d-9098-15de8197f52f")
 			(effects
@@ -5549,7 +5731,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5562,12 +5744,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K1L"
+		(property "MPN" "0603WAF5101T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b8e0cea5-f15e-4de7-845e-b66375555998")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dee197df-0d1e-4679-9966-7663cf8323ff")
 			(effects
 				(font
 					(size 1 1)
@@ -6134,12 +6329,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A475KA8NQNC"
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1f3d2f57-b5fb-487f-ad2f-a1418c4cd609")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e49bc3b-bf7a-4ac2-9fcd-691c61107032")
 			(effects
 				(font
 					(size 1 1)
@@ -6305,7 +6513,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6318,12 +6526,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cf773d94-6c7f-4d6c-9680-661d58f406b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b37c468-1416-4253-9978-d1a789465930")
 			(effects
 				(font
 					(size 1 1)
@@ -6489,7 +6710,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6502,12 +6723,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7f6a81ac-1f7e-4f33-99ae-27793f01bd8f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bf79c1c-a66d-41fa-95d7-05448fd1742b")
 			(effects
 				(font
 					(size 1 1)
@@ -7061,7 +7295,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7074,12 +7308,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d93328ae-fb91-4446-834b-5eafdb1283a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55af1e78-0e13-43a1-9618-5323736a6459")
 			(effects
 				(font
 					(size 1 1)
@@ -7200,7 +7447,7 @@
 				)
 			)
 		)
-		(property "Value" "75pFC"
+		(property "Value" "68pF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "f3eeb4a5-e077-4024-a9be-93bf72959f00")
@@ -7245,7 +7492,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7258,12 +7505,25 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603FRNPO9BN750"
+		(property "MPN" "CL10C680JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dc6414bf-2f72-4e38-82bb-3c9ce2970d2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C28262"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9efc36cc-a69e-490c-a5b4-391f282fc652")
 			(effects
 				(font
 					(size 1 1)
@@ -7429,7 +7689,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7442,12 +7702,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0747KL"
+		(property "MPN" "0603WAF4702T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "93020fb5-ce65-4592-8ea0-f33572b7bb87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "041d3d24-96b9-428c-9134-f71e21e58d7d")
 			(effects
 				(font
 					(size 1 1)
@@ -7613,7 +7886,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7626,12 +7899,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071K5L"
+		(property "MPN" "0603WAF1501T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f70c73cc-e5ec-4928-b718-60949bf5a70d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22843"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c838505c-da8e-4a68-9a07-03ee083c2ee9")
 			(effects
 				(font
 					(size 1 1)
@@ -7742,7 +8028,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C28"
-			(at 2.075 0 90)
+			(at 2.4214 0.2 90)
 			(layer "F.SilkS")
 			(uuid "c4c6f57b-fdcc-49bd-9676-610860aa75e5")
 			(effects
@@ -7797,7 +8083,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7810,12 +8096,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23946702-fb45-4f0d-9758-a7265bcce45c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e43a879d-03f3-40e8-b7d8-ad5482c1aeec")
 			(effects
 				(font
 					(size 1 1)
@@ -8122,6 +8421,7 @@
 		(property "Reference" "R20"
 			(at 0.5991 1.2381 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "19ef9bc5-c62d-42df-aa38-790feaaa2a0a")
 			(effects
 				(font
@@ -8175,7 +8475,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8188,12 +8488,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b8914a0-e1fa-4489-88e5-d050de075388")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef309db2-2cc7-41fc-bdd3-2a668f9e441b")
 			(effects
 				(font
 					(size 1 1)
@@ -8359,7 +8672,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8372,12 +8685,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071K5L"
+		(property "MPN" "0603WAF1501T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e8f7d17c-5f60-4cba-a217-6998c64197c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22843"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9477879-77cb-4c8f-984c-1d585962224a")
 			(effects
 				(font
 					(size 1 1)
@@ -8951,7 +9277,7 @@
 		(descr "Through hole straight socket strip, 1x02, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x02 2.54mm single row")
 		(property "Reference" "J7"
-			(at -2.365 1.27 0)
+			(at -1.665 0.0576 0)
 			(layer "F.SilkS")
 			(uuid "136819f1-3f22-465e-a53a-5d65190a1230")
 			(effects
@@ -9706,7 +10032,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9719,12 +10045,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e27ae936-c634-4910-bf77-7b4b16cfa74c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd44ad42-5587-416a-9b5c-ed81a5eb582c")
 			(effects
 				(font
 					(size 1 1)
@@ -9890,7 +10229,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9903,12 +10242,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8e261db1-b9ac-437b-8b79-5597813609f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6550bd6-aa34-4d52-9558-66c302fce856")
 			(effects
 				(font
 					(size 1 1)
@@ -10074,7 +10426,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10087,12 +10439,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "785d5098-c265-45c4-aabd-fdbdf5313007")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b18f0f4-ba7a-4a62-ba53-a5223e21220d")
 			(effects
 				(font
 					(size 1 1)
@@ -10443,7 +10808,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "hongjiacheng"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10456,12 +10821,25 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54S-7-F"
+		(property "MPN" "BAT54S"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "728fc2b6-bff2-4c3b-b54c-cab0a02c84bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7420333"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a577b99-9eb1-4e0d-813d-4832fccd5491")
 			(effects
 				(font
 					(size 1 1)
@@ -10806,7 +11184,7 @@
 				)
 			)
 		)
-		(property "Value" "56pFC"
+		(property "Value" "68pF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "2cc7e596-3d37-4505-8c2e-a652f6167425")
@@ -10851,7 +11229,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10864,12 +11242,25 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN560"
+		(property "MPN" "CL10C680JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "582b0ecd-1f53-49c8-b9ff-2e17c21a452d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C28262"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b439bfbd-2f6e-47bf-a52f-d70f5bfdbe5b")
 			(effects
 				(font
 					(size 1 1)
@@ -11313,7 +11704,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11326,12 +11717,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5051cf0e-7a2e-4291-bdfe-636a2444bcdd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8854348-a6ed-4f2d-8300-c4d68ebebb6d")
 			(effects
 				(font
 					(size 1 1)
@@ -11497,7 +11901,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11510,12 +11914,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a6617526-3c0a-43cb-aaa7-d075173d1453")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3fd367e0-545b-4954-a4b2-35b1cd8a9027")
 			(effects
 				(font
 					(size 1 1)
@@ -12082,7 +12499,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12095,12 +12512,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a1ae1853-7dce-4e1e-81e0-a8841d8f5692")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d58ab864-483d-4c05-aeaa-29738052283a")
 			(effects
 				(font
 					(size 1 1)
@@ -12549,7 +12979,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12562,12 +12992,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8d326262-10b4-4885-bb66-d40d510a2ce4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23583a10-ecfe-4e77-afc7-be450f81c9d1")
 			(effects
 				(font
 					(size 1 1)
@@ -12973,7 +13416,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "(see LCSC C19077412)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13012,12 +13455,25 @@
 				)
 			)
 		)
-		(property "MPN" "BZT52C15-7-F"
+		(property "MPN" "BZT52C15"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6ca35a4c-1f43-4ea1-91ce-32c3e162cb48")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C19077412"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "492de923-346b-46a1-a5cb-4c26866b8227")
 			(effects
 				(font
 					(size 1 1)
@@ -13786,12 +14242,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KA8NNNC"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "80c89101-8bab-48e0-97f6-a1447e919a56")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9954ae8d-e446-41b7-99d7-e9783e19511d")
 			(effects
 				(font
 					(size 1 1)
@@ -14686,7 +15155,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sullins Connector Solutions"
+		(property "Manufacturer" "JST"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14722,7 +15191,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole dnp)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.8 2.75)
@@ -15023,12 +15492,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e5406c5d-bd30-43f1-bdf9-9016b057dddd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afa6f4a6-9728-4ab2-9b20-c437005fe11e")
 			(effects
 				(font
 					(size 1 1)
@@ -15246,7 +15728,7 @@
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C30"
-			(at -5.295 0 90)
+			(at -4.4742 2.2553 90)
 			(layer "F.SilkS")
 			(uuid "4b06d04f-7a3e-43f2-b794-04de71de9af9")
 			(effects
@@ -15774,7 +16256,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "hongjiacheng"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15787,12 +16269,25 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54S-7-F"
+		(property "MPN" "BAT54S"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2bc85d3a-2746-405c-9d9f-182cc8caa2fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7420333"
+			(at 0 0 45)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "820b630e-0f0a-4dd5-aff2-6512637db306")
 			(effects
 				(font
 					(size 1 1)
@@ -16137,7 +16632,7 @@
 				)
 			)
 		)
-		(property "Value" "B340A"
+		(property "Value" "SS34"
 			(at 0 2.6 90)
 			(layer "F.Fab")
 			(uuid "321c2a1d-5a36-4393-803a-587a9a64bd36")
@@ -16174,7 +16669,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "MDD (Microdiode Semiconductor)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16187,12 +16682,25 @@
 				)
 			)
 		)
-		(property "MPN" "B340A-13-F"
+		(property "MPN" "SS34"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a9d26da5-a4cb-4f0a-90fc-8abdcc01a689")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C8678"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e11bd53-b9a4-476e-85d2-0a9068894561")
 			(effects
 				(font
 					(size 1 1)
@@ -16488,7 +16996,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16501,12 +17009,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1362d5fd-3e25-4a31-83f9-ce03d8602f72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "479123cd-53fa-4fc3-9f67-1bf63c9adc66")
 			(effects
 				(font
 					(size 1 1)
@@ -16672,7 +17193,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16685,12 +17206,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "29dc5a04-7fc8-458f-b2ef-ef946f27d753")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f4780c0-48fe-4e6a-872e-dd030ca2f4b6")
 			(effects
 				(font
 					(size 1 1)
@@ -16856,7 +17390,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16869,12 +17403,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "77945a30-e875-4668-a560-11b7c658ccb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c50a9af-61eb-4ce8-88dc-6a9bbf5f76b6")
 			(effects
 				(font
 					(size 1 1)
@@ -17040,7 +17587,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17053,12 +17600,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e9264a4-ef99-408a-832d-48d21e2c885e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85af2969-bb71-40d1-a46d-2f9fde027df4")
 			(effects
 				(font
 					(size 1 1)
@@ -17224,7 +17784,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17237,12 +17797,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "56ca1cdd-afee-4f26-b45a-2d773e6eb722")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b38ef178-9d83-47e3-a0da-92bd980d1160")
 			(effects
 				(font
 					(size 1 1)
@@ -17408,7 +17981,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17421,12 +17994,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 315)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ab59de87-8faa-4347-9b77-6636b1aaffc8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 315)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fe19758-5a0e-4028-bf69-fdebb2bcf58a")
 			(effects
 				(font
 					(size 1 1)
@@ -17998,7 +18584,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18011,12 +18597,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071K5L"
+		(property "MPN" "0603WAF1501T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a45bffa9-b975-460f-9406-51e31e5ca27b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22843"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65f31c09-48c9-4b1f-9816-fc5b3cb11362")
 			(effects
 				(font
 					(size 1 1)
@@ -18127,7 +18726,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C10"
-			(at -2.295 0 0)
+			(at -2.295 -0.4 0)
 			(layer "F.SilkS")
 			(uuid "2ab38bc9-f2f4-4531-86c7-4f323e3f9c3f")
 			(effects
@@ -18201,6 +18800,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d0ed3d93-ba99-4e5f-b360-af2c7b4b94a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a3f13a8-d749-4f4d-a9d9-0145d59f5ea0")
 			(effects
 				(font
 					(size 1 1)
@@ -18366,7 +18978,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18379,12 +18991,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eb1e3c00-52b1-4808-9792-8ed9b8019640")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e874815a-c7d9-460c-91b6-460eb2dd078c")
 			(effects
 				(font
 					(size 1 1)
@@ -18680,12 +19305,12 @@
 		(descr "Diode SMB (DO-214AA)")
 		(tags "Diode SMB (DO-214AA)")
 		(property "Reference" "D1"
-			(at -4.3736 0.1532 90)
+			(at -3.87 3.0091 0)
 			(layer "F.SilkS")
 			(uuid "bd223aec-41ec-4726-9886-c2f71fcd2480")
 			(effects
 				(font
-					(size 0.6 0.6)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -19055,7 +19680,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19068,12 +19693,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ee51962e-a8e2-48dd-bb20-777ea04bce7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e15c511-8e5d-463e-87e1-5d69ec58784c")
 			(effects
 				(font
 					(size 1 1)
@@ -19239,7 +19877,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "hongjiacheng"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19252,12 +19890,25 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54S-7-F"
+		(property "MPN" "BAT54S"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0a90387e-6a35-4c2b-9350-44a04e7180a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7420333"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39980c58-69c7-4de9-a263-3b8e3c28c0b0")
 			(effects
 				(font
 					(size 1 1)
@@ -19666,6 +20317,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2dd9a6c-948f-46bd-abc2-972adf10a519")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21122"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6eb41fe6-894d-448d-805c-8b3ff7e74f52")
 			(effects
 				(font
 					(size 1 1)
@@ -20098,7 +20762,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20111,12 +20775,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07300RL"
+		(property "MPN" "0603WAF3000T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "65fc01bb-e78f-4b97-8d14-eb138ff9b5ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3a786be-a8f5-4f67-a7e3-4ef380be1484")
 			(effects
 				(font
 					(size 1 1)
@@ -20227,7 +20904,7 @@
 		(descr "Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x06 2.54mm single row")
 		(property "Reference" "J27"
-			(at 0 15.065 0)
+			(at -2.913 14.0047 0)
 			(layer "F.SilkS")
 			(uuid "c9d22cb2-05db-4d64-97d4-af6de9356d41")
 			(effects
@@ -20569,6 +21246,7 @@
 		(property "Reference" "R25"
 			(at 0.5991 1.2381 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2c184843-f92c-4c37-8372-e4441369bca2")
 			(effects
 				(font
@@ -21232,7 +21910,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21245,12 +21923,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071ML"
+		(property "MPN" "0603WAF1004T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1538c7a2-b016-410c-8143-1b3398c9f0d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cf9a512-71b5-4554-8105-37506a099ab4")
 			(effects
 				(font
 					(size 1 1)
@@ -21460,6 +22151,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a6e87b51-5c58-45ae-a3ac-f80fb0dfe250")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C575551"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71b2c408-d1a5-4c6a-8007-2661c5ba5340")
 			(effects
 				(font
 					(size 1 1)
@@ -22110,6 +22814,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24716fe5-7178-4dbb-995b-6f2996dc5274")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4807ce1-162c-49c5-8453-d6fe91e5fe82/8fb560fe-20d3-42f8-90f9-e6f6e74a801e")
 		(sheetname "/power_management/")
@@ -22643,12 +23360,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "08383aa8-43da-40c1-be91-07bf94e4de9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "221ca235-cd2c-4326-bad4-0c03879c64c4")
 			(effects
 				(font
 					(size 1 1)
@@ -22814,7 +23544,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22827,12 +23557,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3f62a8b5-f33c-41a5-ab5a-5c222526c4b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a37ab2fd-fc8a-4cb6-beed-50e80f6f8302")
 			(effects
 				(font
 					(size 1 1)
@@ -22999,7 +23742,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23012,12 +23755,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "007634a5-aeac-452f-9506-7cef081a12f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "301ca00c-523d-4ee8-aeec-ca7a6403c23b")
 			(effects
 				(font
 					(size 1 1)
@@ -23183,7 +23939,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23196,12 +23952,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99a5d170-24df-42bc-a0e5-8132bb8ca5b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c867549-bb09-4c01-997f-f5077d02ccab")
 			(effects
 				(font
 					(size 1 1)
@@ -23551,7 +24320,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23564,12 +24333,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3cbce0bb-2678-4595-b169-1343badfd4cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74009d1b-cfee-411b-b1b2-3887405d0afe")
 			(effects
 				(font
 					(size 1 1)
@@ -23735,7 +24517,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23748,12 +24530,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "27cc45ac-a2c1-4ece-a7b0-40646d12185a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e2887b6-2528-4a9c-b5ff-432afea41360")
 			(effects
 				(font
 					(size 1 1)
@@ -23919,7 +24714,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23932,12 +24727,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a03f9b36-5e41-4977-9045-5a819dfc84f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cea7aff-2890-4928-886d-7579958d476a")
 			(effects
 				(font
 					(size 1 1)
@@ -24103,7 +24911,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "hongjiacheng"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24116,12 +24924,25 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54S-7-F"
+		(property "MPN" "BAT54S"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ee8076e5-3aca-4a18-b638-0271a15b4f78")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7420333"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18ac8717-aaf6-4a95-ba32-1ac38f45a2ec")
 			(effects
 				(font
 					(size 1 1)
@@ -24537,6 +25358,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C21122"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd0cbcd1-fdc9-4e8d-a181-3850036b1290")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/50e11b51-c696-4b5d-a9fd-9f116baf2bd0/8cfa220c-4b87-45a2-bbb6-77fad5a29418")
 		(sheetname "/motion/")
@@ -24879,7 +25713,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24892,12 +25726,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071K5L"
+		(property "MPN" "0603WAF1501T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1598a3a3-fba1-466c-8ea3-277a51f15238")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22843"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07db3b94-45a4-4871-9bad-7c2b0de3a6f8")
 			(effects
 				(font
 					(size 1 1)
@@ -25423,6 +26270,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5a1afe00-b524-43f4-98f7-5b6a77f10597")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a62133d6-42fd-4bc0-a58b-baeb7682d7fe")
 			(effects
 				(font
 					(size 1 1)
@@ -27007,7 +27867,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27020,12 +27880,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "afd8dcab-604d-4af2-90c7-8ecbeaa31b70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9570725d-6963-451b-b454-f05369c275bb")
 			(effects
 				(font
 					(size 1 1)
@@ -27191,7 +28064,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27204,12 +28077,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e5781075-745b-40e1-a3cd-3e70dfacb81f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bf8156a-0875-4716-8581-8524711ce429")
 			(effects
 				(font
 					(size 1 1)
@@ -27375,7 +28261,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27388,12 +28274,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "663ce5be-5ca2-4a6c-b6e4-1cb7c4df5b0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16d6fe96-9746-4734-baee-433da85ea97a")
 			(effects
 				(font
 					(size 1 1)
@@ -27559,7 +28458,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Jiangsu Changjing Electronics"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27572,12 +28471,25 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3904LT1G"
+		(property "MPN" "MMBT3904"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "662c4ada-fece-4e15-8088-40292954a885")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C20526"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2778729b-fa8a-4779-88aa-868ecb8a2b3f")
 			(effects
 				(font
 					(size 1 1)
@@ -28006,12 +28918,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "90dc43c5-d6fd-422e-833a-0ea01ad36077")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26f2e01e-a440-43f0-a153-7a860b2f30dc")
 			(effects
 				(font
 					(size 1 1)
@@ -28177,7 +29102,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28190,12 +29115,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23afaeba-a650-422e-bd19-f3cecaa1118d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0e7da02-b74a-4ae0-b110-c49064322b0a")
 			(effects
 				(font
 					(size 1 1)
@@ -28481,12 +29419,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "478e62f1-4131-463e-abd8-42c9a5227b38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bd8adc8-1bb2-4bfd-875f-fba8a220b6d7")
 			(effects
 				(font
 					(size 1 1)
@@ -28759,7 +29710,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28772,12 +29723,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9446d1a6-9a35-499a-9183-13cbd3c4edb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ddaf163-2b1d-4c99-8744-d54f7bcf9c3b")
 			(effects
 				(font
 					(size 1 1)
@@ -29210,7 +30174,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Jiangsu Changjing Electronics"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29223,12 +30187,25 @@
 				)
 			)
 		)
-		(property "MPN" "2N7002LT1G"
+		(property "MPN" "2N7002"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a04216f1-71ee-44a4-bbe5-00118b85b26b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C8545"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04037f78-f6a6-43e3-a442-e5b592ebdc06")
 			(effects
 				(font
 					(size 1 1)
@@ -30517,7 +31494,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30530,12 +31507,25 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3906LT1G"
+		(property "MPN" "MMBT3906"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7ae2a8c8-d6e1-4461-87de-3aa7f320650b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7420354"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec511fd6-6858-4842-9e83-270bb58d853d")
 			(effects
 				(font
 					(size 1 1)
@@ -30951,7 +31941,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30964,12 +31954,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071ML"
+		(property "MPN" "0603WAF1004T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "164b880f-2837-4442-981b-c0ee686f7478")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24e98eaa-4ad0-4bfd-9ad1-89ab5e52cc9b")
 			(effects
 				(font
 					(size 1 1)
@@ -31093,7 +32096,7 @@
 		(descr "Inductor, Bourns, SRP5030T, 5.7mmx5.2mm (Script generated with StandardBox.py) (https://www.bourns.com/data/global/pdfs/SRP5030T.pdf)")
 		(tags "Inductor Bourns_SRP5030T")
 		(property "Reference" "L1"
-			(at 4.105 2 90)
+			(at 1.7415 1.5832 0)
 			(layer "F.SilkS")
 			(uuid "5f51db48-b6ce-4527-950c-2406f8d7a3f2")
 			(effects
@@ -31637,7 +32640,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31650,12 +32653,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0747KL"
+		(property "MPN" "0603WAF4702T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ecf96eae-7b72-4f9e-9fec-d560a318c7e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f14aea17-34d9-4b72-beed-afbf387e536a")
 			(effects
 				(font
 					(size 1 1)
@@ -33487,7 +34503,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33500,12 +34516,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "89df0cbf-8bd5-4a36-afe0-29851a484030")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70a647e1-6a4f-49f4-93e2-c92de1f064cd")
 			(effects
 				(font
 					(size 1 1)
@@ -34479,7 +35508,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34492,12 +35521,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4cf85e33-ecfc-4a29-8776-32e82010b082")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db76c550-f2b3-4ccb-91e5-562ce62fd221")
 			(effects
 				(font
 					(size 1 1)
@@ -34663,7 +35705,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34676,12 +35718,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f7dcb17f-92da-40c8-baf5-a7337e369910")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71cb827e-cc39-4d98-bb25-90305fd17aea")
 			(effects
 				(font
 					(size 1 1)
@@ -34847,7 +35902,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34860,12 +35915,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a586d23f-fe6f-4bab-a35b-dd7a418441a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14298d79-c335-4f32-a86c-f79ba4b780e3")
 			(effects
 				(font
 					(size 1 1)
@@ -35044,12 +36112,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7fa1a0ff-8aa5-43e9-b5c1-d24ab5038982")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4329a55c-664c-4a10-93a0-2a00aad64aad")
 			(effects
 				(font
 					(size 1 1)
@@ -35483,7 +36564,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35496,12 +36577,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eef01ef9-9ffe-434f-992b-21b770443fa6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db1758ad-9cd7-4e9d-8aab-b10cbde70cc5")
 			(effects
 				(font
 					(size 1 1)
@@ -35668,7 +36762,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Lite-On"
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35681,12 +36775,25 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C171KRKT"
+		(property "MPN" "NCD0805R1"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ba4b2be2-efe8-44e3-b91a-476188eddc49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c00a492b-22ef-435b-bc5c-2007785f040d")
 			(effects
 				(font
 					(size 1 1)
@@ -35916,7 +37023,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35929,12 +37036,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bb43a105-2660-4ac2-88bc-ce6c2b01b81f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aae8305b-c46b-42c3-bf5c-46c2c50c973f")
 			(effects
 				(font
 					(size 1 1)
@@ -36100,7 +37220,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36113,12 +37233,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b1278ae-9403-465a-b72c-7cd0fb4140a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b45e9f64-d560-488d-a562-66dfde16189f")
 			(effects
 				(font
 					(size 1 1)
@@ -36284,7 +37417,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36297,12 +37430,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0733KL"
+		(property "MPN" "0603WAF3302T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "017cae2b-0086-4c16-aa0c-d130cba956c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C4216"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db415a0c-1fa3-4dbd-a8cd-7faf1bf5323f")
 			(effects
 				(font
 					(size 1 1)
@@ -36468,7 +37614,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36481,12 +37627,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3ec26ba0-b024-45bc-9e6e-96af969c3c70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9cefd95-5cb8-42f1-818f-8d37c108e676")
 			(effects
 				(font
 					(size 1 1)
@@ -36652,7 +37811,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36665,12 +37824,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "90b7fb81-6fe6-4539-ac8e-3f82f0592835")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2a5c65a-3687-487c-81b5-71b2ad6aa70d")
 			(effects
 				(font
 					(size 1 1)
@@ -36837,7 +38009,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36850,12 +38022,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f0bfd806-c890-488d-b227-68744ffb287a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ce0245c-2b26-4de5-bdef-7b6f5b9a7f2e")
 			(effects
 				(font
 					(size 1 1)
@@ -37021,7 +38206,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37034,12 +38219,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071K5L"
+		(property "MPN" "0603WAF1501T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0944bf73-cb5d-4da1-b824-6daf5d32d365")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22843"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f627c6ec-fd7b-4136-b107-b1bd2d047baa")
 			(effects
 				(font
 					(size 1 1)
@@ -37197,7 +38395,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "(see LCSC C19077412)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37210,12 +38408,25 @@
 				)
 			)
 		)
-		(property "MPN" "BZT52C15-7-F"
+		(property "MPN" "BZT52C15"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c764a4b0-d659-4442-b34e-5e6753167f23")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C19077412"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6864adcb-d4c8-47d8-aa86-74dd75a1547a")
 			(effects
 				(font
 					(size 1 1)
@@ -37705,7 +38916,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "hongjiacheng"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37718,12 +38929,25 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54S-7-F"
+		(property "MPN" "BAT54S"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dc276050-0688-4087-9524-b84a95cd09b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7420333"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6ce76b5-9170-450e-b410-0bba9d7b37fe")
 			(effects
 				(font
 					(size 1 1)
@@ -38139,6 +39363,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f33dbf4-4f18-4fdc-b5e6-04bfbd9960ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4807ce1-162c-49c5-8453-d6fe91e5fe82/8a834195-993b-40da-a6bd-4e65ecd74e65")
 		(sheetname "/power_management/")
@@ -38297,7 +39534,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38310,12 +39547,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5af45551-ff8e-4ea0-9f43-eedba8b8ecdc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fb3cfbc-906a-4803-bb42-9ef54fd60862")
 			(effects
 				(font
 					(size 1 1)
@@ -38481,7 +39731,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38494,12 +39744,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "259d5938-61d5-4a7f-a8b3-3d7ab4280113")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1ab4d6e-f588-420c-85a0-8a4ec3b4a29a")
 			(effects
 				(font
 					(size 1 1)
@@ -38665,7 +39928,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38678,12 +39941,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fe1db21b-8760-4afc-aa81-56abc04d985c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea7a278c-8072-43f9-92e7-16bb09bfbe68")
 			(effects
 				(font
 					(size 1 1)
@@ -39795,7 +41071,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39808,12 +41084,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3560aafc-22d7-40e7-9af6-7f87ac9c1f7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3c8ec24-19f3-41c8-8257-b9f2981d5416")
 			(effects
 				(font
 					(size 1 1)
@@ -39979,7 +41268,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39992,12 +41281,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4356b805-5536-4771-9e1a-9a26d413f68d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "256dab78-13a2-4cb5-a68f-0622a5f82429")
 			(effects
 				(font
 					(size 1 1)
@@ -40163,7 +41465,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40176,12 +41478,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6a36c3ee-5e38-4c05-8bce-71224a265391")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26da74b9-d2f8-465c-84cc-8251db72e328")
 			(effects
 				(font
 					(size 1 1)
@@ -40360,12 +41675,25 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KA8NNNC"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ea06503f-fcde-494e-8501-1ee11345beb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d97840e-2656-4457-9ef3-1afc0cca12a8")
 			(effects
 				(font
 					(size 1 1)
@@ -40557,6 +41885,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fff10084-ee59-4b32-8bed-4da135918477")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/50e11b51-c696-4b5d-a9fd-9f116baf2bd0/ffbc6332-1b8c-46be-b02e-8d37cd7755bc")
 		(sheetname "/motion/")
@@ -40660,6 +42001,7 @@
 		(property "Reference" "U6"
 			(at 0 -1.7 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "9b513906-faf5-433a-b420-bb731dc431eb")
 			(effects
 				(font
@@ -40759,6 +42101,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b64b15e9-70d8-401e-b09f-1dcecb8c70e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C575551"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20152323-27f0-4245-a800-ff5d7ace683a")
 			(effects
 				(font
 					(size 1 1)
@@ -41383,7 +42738,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41396,12 +42751,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6eff4cf2-89fe-41eb-8d9c-790274c25bb3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbeaa6e9-dd7b-4938-a69a-a31a93d8a8cc")
 			(effects
 				(font
 					(size 1 1)
@@ -41586,6 +42954,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "49587f71-f77a-4cd5-abab-b7ee9a61ab17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d402156-7106-42f5-929c-2111dfcd33d4")
 			(effects
 				(font
 					(size 1 1)
@@ -42110,7 +43491,7 @@
 				)
 			)
 		)
-		(property "Value" "39R"
+		(property "Value" "300R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "9f5178f5-a5a3-4388-a04f-7030efd4046d")
@@ -42155,7 +43536,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42168,12 +43549,25 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0739RL"
+		(property "MPN" "0603WAF3000T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4cfef370-0a97-4f3f-bb36-cca75e5fd613")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "722374b4-ad71-47d8-b4cf-83356b5c1bc6")
 			(effects
 				(font
 					(size 1 1)
@@ -42904,25 +44298,13 @@
 			(uuid "21ce2e40-573b-4cb4-9e93-124bae41f778")
 		)
 		(fp_text user "*"
-			(at -2.97815 -3.6068 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "ce2f1987-874c-4614-a319-4f3078a6cd48")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(fp_text user "*"
-			(at -2.8392 -2.819 0)
+			(at -1.3837 -1.5977 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "6f3d4506-a8d0-4b81-96dd-bb8275ec3a32")
 			(effects
 				(font
-					(size 0.6 0.6)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -44761,14 +46143,6 @@
 		(uuid "768795af-12df-45f3-b74b-49cc452db4cb")
 	)
 	(segment
-		(start 173.18 36.43)
-		(end 173.03 36.43)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "7718040b-4d05-4e2a-9a4d-144e3f3de35c")
-	)
-	(segment
 		(start 167.38 41.08)
 		(end 167.718029 41.08)
 		(width 0.5)
@@ -44895,14 +46269,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "cfefd578-1f70-4d31-a710-3b47402bd1d1")
-	)
-	(segment
-		(start 173.03 36.43)
-		(end 172.62 36.02)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "d091bc14-5d4b-423a-93a3-8e44bac965b7")
 	)
 	(segment
 		(start 156.395 28.4025)
@@ -45399,14 +46765,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "53906da1-a8ae-4bf9-a069-850471b4cee5")
-	)
-	(via
-		(at 172.62 36.02)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "540fc36b-c199-42c8-aa8e-043c5493e526")
 	)
 	(via
 		(at 154.55 69.617)
@@ -45935,14 +47293,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "d7deb0ae-f9bd-47f6-ab41-3959e685624c")
-	)
-	(via
-		(at 173.13 36.53)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "da52a135-5abf-4595-9959-ab7dec7f5cbf")
 	)
 	(via
 		(at 118.55 61.823)
@@ -51889,6 +53239,94 @@
 		(uuid "e69c8643-af17-4552-ad41-0ef94fe72d82")
 	)
 	(segment
+		(start 151.26 33.98)
+		(end 149.75 32.47)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "0882d9f4-0d54-427b-8d0f-395528e7ff01")
+	)
+	(segment
+		(start 171.95 37.7)
+		(end 173.18 38.93)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "21842812-b734-48ab-bc58-4ba01533287d")
+	)
+	(segment
+		(start 153.285 37.7)
+		(end 171.95 37.7)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "280a4b12-37b7-4034-a67c-fcf30939db8b")
+	)
+	(segment
+		(start 148.86 31.11)
+		(end 148.32 31.11)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "34e07f76-f905-405d-9485-bd58f6ea8661")
+	)
+	(segment
+		(start 151.26 34.15)
+		(end 151.26 35.675)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "3add6d60-61e6-4fac-9db0-1fbc53549858")
+	)
+	(segment
+		(start 151.26 35.675)
+		(end 151.31 35.725)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "41c229de-86f1-4a5d-a33b-c88ef708a862")
+	)
+	(segment
+		(start 149.75 32.47)
+		(end 149.75 32)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "53cde8ef-911c-49eb-bd89-fb997db6e4c5")
+	)
+	(segment
+		(start 148.32 31.11)
+		(end 147 29.79)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "5ba3cf68-7339-4c9d-afc7-547a5d11d860")
+	)
+	(segment
+		(start 151.26 34.15)
+		(end 151.26 33.98)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "709a4696-7824-4c64-abe5-0cf459ee7a1d")
+	)
+	(segment
+		(start 149.75 32)
+		(end 148.86 31.11)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "7b9ef866-82a8-4476-a83a-22da3a0e27cf")
+	)
+	(segment
+		(start 151.26 35.675)
+		(end 153.285 37.7)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J5-Pin_2)")
+		(uuid "b3a57612-6729-4afd-b409-22723432d608")
+	)
+	(segment
 		(start 167.665 62.135001)
 		(end 168.115001 61.685)
 		(width 0.5)
@@ -55672,94 +57110,6 @@
 		(net "Net-(U6-NSLEEP)")
 		(uuid "f0b63ac5-da4b-4143-afba-a046667693a1")
 	)
-	(segment
-		(start 151.26 33.98)
-		(end 149.75 32.47)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "0882d9f4-0d54-427b-8d0f-395528e7ff01")
-	)
-	(segment
-		(start 171.95 37.7)
-		(end 173.18 38.93)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "21842812-b734-48ab-bc58-4ba01533287d")
-	)
-	(segment
-		(start 153.285 37.7)
-		(end 171.95 37.7)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "280a4b12-37b7-4034-a67c-fcf30939db8b")
-	)
-	(segment
-		(start 148.86 31.11)
-		(end 148.32 31.11)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "34e07f76-f905-405d-9485-bd58f6ea8661")
-	)
-	(segment
-		(start 151.26 34.15)
-		(end 151.26 35.675)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "3add6d60-61e6-4fac-9db0-1fbc53549858")
-	)
-	(segment
-		(start 151.26 35.675)
-		(end 151.31 35.725)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "41c229de-86f1-4a5d-a33b-c88ef708a862")
-	)
-	(segment
-		(start 149.75 32.47)
-		(end 149.75 32)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "53cde8ef-911c-49eb-bd89-fb997db6e4c5")
-	)
-	(segment
-		(start 148.32 31.11)
-		(end 147 29.79)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "5ba3cf68-7339-4c9d-afc7-547a5d11d860")
-	)
-	(segment
-		(start 151.26 34.15)
-		(end 151.26 33.98)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "709a4696-7824-4c64-abe5-0cf459ee7a1d")
-	)
-	(segment
-		(start 149.75 32)
-		(end 148.86 31.11)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "7b9ef866-82a8-4476-a83a-22da3a0e27cf")
-	)
-	(segment
-		(start 151.26 35.675)
-		(end 153.285 37.7)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J5-Pin_2)")
-		(uuid "b3a57612-6729-4afd-b409-22723432d608")
-	)
 	(zone
 		(layers "F.Cu" "B.Cu")
 		(uuid "0b5a5afb-78e8-405c-b9e8-a04f77b43ec0")
@@ -58032,145 +59382,145 @@
 			(layer "F.Cu")
 			(pts
 				(xy 156.020546 58.820185) (xy 156.041188 58.836819) (xy 157.340897 60.136528) (xy 157.340926 60.136559)
-				(xy 157.490342 60.285975) (xy 157.490345 60.285977) (xy 157.662402 60.400941) (xy 157.85358 60.48013)
-				(xy 157.993638 60.507989) (xy 158.05653 60.520499) (xy 158.056534 60.5205) (xy 158.056535 60.5205)
-				(xy 163.924481 60.5205) (xy 163.99152 60.540185) (xy 164.037275 60.592989) (xy 164.047219 60.662147)
-				(xy 164.018194 60.725703) (xy 164.012162 60.732181) (xy 163.034713 61.709628) (xy 162.97339 61.743113)
-				(xy 162.960289 61.745236) (xy 162.949305 61.746416) (xy 162.907516 61.750908) (xy 162.772671 61.801202)
-				(xy 162.772664 61.801206) (xy 162.657455 61.887452) (xy 162.657452 61.887455) (xy 162.571206 62.002664)
-				(xy 162.571202 62.002671) (xy 162.520908 62.137517) (xy 162.514501 62.197116) (xy 162.5145 62.197135)
-				(xy 162.5145 62.842869) (xy 162.514501 62.842876) (xy 162.520908 62.902483) (xy 162.571202 63.037328)
-				(xy 162.571203 63.03733) (xy 162.654685 63.148847) (xy 162.679102 63.214311) (xy 162.664251 63.282584)
-				(xy 162.624309 63.32626) (xy 162.545348 63.37902) (xy 162.545343 63.379024) (xy 162.477906 63.446459)
-				(xy 162.477902 63.446465) (xy 162.349025 63.575341) (xy 162.349024 63.575342) (xy 162.234058 63.747403)
-				(xy 162.15487 63.938579) (xy 162.154868 63.938587) (xy 162.1145 64.14153) (xy 162.1145 65.318506)
-				(xy 162.094815 65.385545) (xy 162.078181 65.406187) (xy 161.899248 65.585119) (xy 161.837925 65.618604)
-				(xy 161.768233 65.61362) (xy 161.712763 65.572364) (xy 161.702671 65.559056) (xy 161.632922 65.467078)
-				(xy 161.63292 65.467077) (xy 161.63292 65.467076) (xy 161.512343 65.375639) (xy 161.416192 65.337722)
-				(xy 161.371564 65.320123) (xy 161.371563 65.320122) (xy 161.371561 65.320122) (xy 161.325926 65.314642)
-				(xy 161.283102 65.3095) (xy 159.896898 65.3095) (xy 159.857853 65.314188) (xy 159.808438 65.320122)
-				(xy 159.667656 65.375639) (xy 159.547077 65.467077) (xy 159.455639 65.587656) (xy 159.400122 65.728438)
-				(xy 159.398383 65.742922) (xy 159.3895 65.816898) (xy 159.3895 67.903102) (xy 159.395126 67.949954)
-				(xy 159.400122 67.991561) (xy 159.455639 68.132343) (xy 159.547077 68.252922) (xy 159.667658 68.344361)
-				(xy 159.66766 68.344362) (xy 159.692205 68.354042) (xy 159.747349 68.396948) (xy 159.770542 68.462855)
-				(xy 159.754421 68.53084) (xy 159.734396 68.557077) (xy 155.734491 72.556983) (xy 155.734489 72.556985)
-				(xy 155.710602 72.598361) (xy 155.689789 72.634412) (xy 155.68973 72.634514) (xy 155.689728 72.634516)
-				(xy 155.662018 72.682509) (xy 155.662017 72.68251) (xy 155.650817 72.724308) (xy 155.6245 72.822525)
-				(xy 155.6245 72.822527) (xy 155.6245 77.034683) (xy 155.604815 77.101722) (xy 155.573385 77.135001)
-				(xy 155.425505 77.242441) (xy 155.4255 77.242445) (xy 155.297445 77.3705) (xy 155.297441 77.370505)
-				(xy 155.191006 77.517002) (xy 155.108788 77.67836) (xy 155.108787 77.678363) (xy 155.052829 77.850589)
-				(xy 155.0245 78.029448) (xy 155.0245 78.210551) (xy 155.052829 78.38941) (xy 155.108787 78.561636)
-				(xy 155.108788 78.561639) (xy 155.180584 78.702544) (xy 155.191004 78.722994) (xy 155.240245 78.790769)
-				(xy 155.263725 78.856575) (xy 155.2479 78.924629) (xy 155.197794 78.973324) (xy 155.129316 78.987199)
-				(xy 155.077928 78.971042) (xy 155.004237 78.928497) (xy 154.929192 78.908389) (xy 154.896018 78.8995)
-				(xy 154.896017 78.8995) (xy 153.546411 78.8995) (xy 153.479372 78.879815) (xy 153.433617 78.827011)
-				(xy 153.423673 78.757853) (xy 153.435927 78.719204) (xy 153.516209 78.561644) (xy 153.516212 78.561636)
-				(xy 153.540291 78.487527) (xy 153.572171 78.389409) (xy 153.590181 78.275701) (xy 153.6005 78.210551)
-				(xy 153.6005 78.029448) (xy 153.580269 77.901721) (xy 153.572171 77.850591) (xy 153.523404 77.700498)
-				(xy 153.516212 77.678363) (xy 153.516211 77.67836) (xy 153.479741 77.606785) (xy 153.433996 77.517006)
-				(xy 153.382586 77.446246) (xy 153.327558 77.370505) (xy 153.327554 77.3705) (xy 153.199499 77.242445)
-				(xy 153.199494 77.242441) (xy 153.052997 77.136006) (xy 153.052996 77.136005) (xy 153.052994 77.136004)
-				(xy 152.966422 77.091893) (xy 152.891639 77.053788) (xy 152.891636 77.053787) (xy 152.71941 76.997829)
-				(xy 152.559321 76.972473) (xy 152.496186 76.942544) (xy 152.459255 76.883232) (xy 152.460253 76.81337)
-				(xy 152.498863 76.755137) (xy 152.559321 76.727527) (xy 152.641099 76.714574) (xy 152.719409 76.702171)
-				(xy 152.891639 76.646211) (xy 153.052994 76.563996) (xy 153.199501 76.457553) (xy 153.327553 76.329501)
-				(xy 153.433996 76.182994) (xy 153.516211 76.021639) (xy 153.572171 75.849409) (xy 153.588886 75.743874)
-				(xy 153.6005 75.670551) (xy 153.6005 75.489448) (xy 153.581177 75.367452) (xy 153.572171 75.310591)
-				(xy 153.536041 75.199392) (xy 153.516212 75.138363) (xy 153.516211 75.13836) (xy 153.462554 75.033054)
-				(xy 153.433996 74.977006) (xy 153.399558 74.929606) (xy 153.327558 74.830505) (xy 153.327554 74.8305)
-				(xy 153.199499 74.702445) (xy 153.199494 74.702441) (xy 153.052997 74.596006) (xy 153.052996 74.596005)
-				(xy 153.052994 74.596004) (xy 152.992801 74.565334) (xy 152.891639 74.513788) (xy 152.891636 74.513787)
-				(xy 152.71941 74.457829) (xy 152.559321 74.432473) (xy 152.496186 74.402544) (xy 152.459255 74.343232)
-				(xy 152.460253 74.27337) (xy 152.498863 74.215137) (xy 152.559321 74.187527) (xy 152.629425 74.176422)
-				(xy 152.719409 74.162171) (xy 152.891639 74.106211) (xy 153.052994 74.023996) (xy 153.199501 73.917553)
-				(xy 153.327553 73.789501) (xy 153.433996 73.642994) (xy 153.516211 73.481639) (xy 153.572171 73.309409)
-				(xy 153.592006 73.184174) (xy 153.6005 73.130551) (xy 153.6005 72.949448) (xy 153.580452 72.822876)
-				(xy 153.572171 72.770591) (xy 153.527958 72.634514) (xy 153.516212 72.598363) (xy 153.516211 72.59836)
-				(xy 153.466105 72.500023) (xy 153.433996 72.437006) (xy 153.396073 72.384809) (xy 153.327558 72.290505)
-				(xy 153.327554 72.2905) (xy 153.199499 72.162445) (xy 153.199494 72.162441) (xy 153.052997 72.056006)
-				(xy 153.052996 72.056005) (xy 153.052994 72.056004) (xy 152.992403 72.025131) (xy 152.891639 71.973788)
-				(xy 152.891636 71.973787) (xy 152.71941 71.917829) (xy 152.559321 71.892473) (xy 152.496186 71.862544)
-				(xy 152.459255 71.803232) (xy 152.460253 71.73337) (xy 152.498863 71.675137) (xy 152.559321 71.647527)
-				(xy 152.629425 71.636422) (xy 152.719409 71.622171) (xy 152.891639 71.566211) (xy 153.052994 71.483996)
-				(xy 153.199501 71.377553) (xy 153.327553 71.249501) (xy 153.433996 71.102994) (xy 153.516211 70.941639)
-				(xy 153.572171 70.769409) (xy 153.590393 70.65436) (xy 153.6005 70.590551) (xy 153.6005 70.409448)
-				(xy 153.579998 70.280008) (xy 153.572171 70.230591) (xy 153.537887 70.125075) (xy 153.516212 70.058363)
-				(xy 153.516211 70.05836) (xy 153.453753 69.935782) (xy 153.433996 69.897006) (xy 153.329653 69.753389)
-				(xy 153.327558 69.750505) (xy 153.327554 69.7505) (xy 153.199499 69.622445) (xy 153.199494 69.622441)
-				(xy 153.052997 69.516006) (xy 153.052996 69.516005) (xy 153.052994 69.516004) (xy 153.0013 69.489664)
-				(xy 152.891639 69.433788) (xy 152.891636 69.433787) (xy 152.71941 69.377829) (xy 152.559321 69.352473)
-				(xy 152.496186 69.322544) (xy 152.459255 69.263232) (xy 152.460253 69.19337) (xy 152.498863 69.135137)
-				(xy 152.559321 69.107527) (xy 152.629425 69.096422) (xy 152.719409 69.082171) (xy 152.891639 69.026211)
-				(xy 153.052994 68.943996) (xy 153.199501 68.837553) (xy 153.327553 68.709501) (xy 153.433996 68.562994)
-				(xy 153.516211 68.401639) (xy 153.516784 68.399877) (xy 153.536351 68.339654) (xy 153.572171 68.229409)
-				(xy 153.590132 68.116007) (xy 153.6005 68.050551) (xy 153.6005 67.869448) (xy 153.573223 67.697234)
-				(xy 153.572171 67.690591) (xy 153.537889 67.585079) (xy 153.516212 67.518363) (xy 153.516211 67.51836)
-				(xy 153.483832 67.454815) (xy 153.433996 67.357006) (xy 153.399489 67.309511) (xy 153.327558 67.210505)
-				(xy 153.327554 67.2105) (xy 153.199499 67.082445) (xy 153.199494 67.082441) (xy 153.052997 66.976006)
-				(xy 153.052996 66.976005) (xy 153.052994 66.976004) (xy 153.0013 66.949664) (xy 152.891639 66.893788)
-				(xy 152.891636 66.893787) (xy 152.71941 66.837829) (xy 152.559321 66.812473) (xy 152.496186 66.782544)
-				(xy 152.459255 66.723232) (xy 152.460253 66.65337) (xy 152.498863 66.595137) (xy 152.559321 66.567527)
-				(xy 152.632058 66.556006) (xy 152.719409 66.542171) (xy 152.891639 66.486211) (xy 153.052994 66.403996)
-				(xy 153.199501 66.297553) (xy 153.327553 66.169501) (xy 153.433996 66.022994) (xy 153.489937 65.913203)
-				(xy 153.53791 65.862409) (xy 153.600421 65.8455) (xy 155.514901 65.8455) (xy 155.58194 65.865185)
-				(xy 155.602582 65.881818) (xy 155.681284 65.96052) (xy 155.681286 65.960521) (xy 155.68129 65.960524)
-				(xy 155.818209 66.039573) (xy 155.818216 66.039577) (xy 155.970943 66.0805) (xy 155.970945 66.0805)
-				(xy 156.129055 66.0805) (xy 156.129057 66.0805) (xy 156.281784 66.039577) (xy 156.418716 65.96052)
-				(xy 156.53052 65.848716) (xy 156.609577 65.711784) (xy 156.6505 65.559057) (xy 156.6505 65.400943)
-				(xy 156.609577 65.248216) (xy 156.587528 65.210025) (xy 156.530524 65.11129) (xy 156.530518 65.111282)
-				(xy 156.418717 64.999481) (xy 156.418709 64.999475) (xy 156.28179 64.920426) (xy 156.281786 64.920424)
-				(xy 156.281784 64.920423) (xy 156.129057 64.8795) (xy 155.970943 64.8795) (xy 155.818216 64.920423)
-				(xy 155.818213 64.920424) (xy 155.718685 64.977887) (xy 155.656685 64.9945) (xy 153.600421 64.9945)
-				(xy 153.533382 64.974815) (xy 153.489937 64.926796) (xy 153.433996 64.817006) (xy 153.433994 64.817003)
-				(xy 153.433993 64.817001) (xy 153.327558 64.670505) (xy 153.327554 64.6705) (xy 153.199499 64.542445)
-				(xy 153.199494 64.542441) (xy 153.052997 64.436006) (xy 153.052996 64.436005) (xy 153.052994 64.436004)
-				(xy 153.0013 64.409664) (xy 152.891639 64.353788) (xy 152.891636 64.353787) (xy 152.71941 64.297829)
-				(xy 152.559321 64.272473) (xy 152.496186 64.242544) (xy 152.459255 64.183232) (xy 152.460253 64.11337)
-				(xy 152.498863 64.055137) (xy 152.559321 64.027527) (xy 152.629425 64.016422) (xy 152.719409 64.002171)
-				(xy 152.891639 63.946211) (xy 153.052994 63.863996) (xy 153.199501 63.757553) (xy 153.327553 63.629501)
-				(xy 153.433996 63.482994) (xy 153.516211 63.321639) (xy 153.572171 63.149409) (xy 153.586765 63.057259)
-				(xy 153.6005 62.970551) (xy 153.6005 62.789448) (xy 153.576177 62.635886) (xy 153.572171 62.610591)
-				(xy 153.516211 62.438361) (xy 153.516211 62.43836) (xy 153.469837 62.347348) (xy 153.433996 62.277006)
-				(xy 153.385562 62.210342) (xy 153.327558 62.130505) (xy 153.327554 62.1305) (xy 153.199499 62.002445)
-				(xy 153.199494 62.002441) (xy 153.052997 61.896006) (xy 153.052996 61.896005) (xy 153.052994 61.896004)
-				(xy 153.0013 61.869664) (xy 152.891639 61.813788) (xy 152.891636 61.813787) (xy 152.71941 61.757829)
-				(xy 152.559321 61.732473) (xy 152.496186 61.702544) (xy 152.459255 61.643232) (xy 152.460253 61.57337)
-				(xy 152.498863 61.515137) (xy 152.559321 61.487527) (xy 152.629425 61.476422) (xy 152.719409 61.462171)
-				(xy 152.891639 61.406211) (xy 153.052994 61.323996) (xy 153.199501 61.217553) (xy 153.327553 61.089501)
-				(xy 153.433996 60.942994) (xy 153.516211 60.781639) (xy 153.572171 60.609409) (xy 153.590694 60.492461)
-				(xy 153.6005 60.430551) (xy 153.6005 60.249448) (xy 153.582614 60.136528) (xy 153.572171 60.070591)
-				(xy 153.516211 59.898361) (xy 153.516211 59.89836) (xy 153.48683 59.840697) (xy 153.433996 59.737006)
-				(xy 153.403317 59.69478) (xy 153.327558 59.590505) (xy 153.327554 59.5905) (xy 153.199499 59.462445)
-				(xy 153.18999 59.455536) (xy 153.147326 59.400204) (xy 153.14135 59.33059) (xy 153.173958 59.268797)
-				(xy 153.175129 59.267608) (xy 153.394963 59.047774) (xy 153.456284 59.014291) (xy 153.525976 59.019275)
-				(xy 153.581909 59.061147) (xy 153.602416 59.103362) (xy 153.618552 59.163579) (xy 153.618553 59.16358)
-				(xy 153.637016 59.232485) (xy 153.707597 59.354737) (xy 153.709489 59.358013) (xy 153.709491 59.358016)
-				(xy 156.923036 62.571561) (xy 156.95513 62.627148) (xy 156.977425 62.710353) (xy 156.977424 62.710353)
-				(xy 156.987013 62.746139) (xy 156.987016 62.746146) (xy 157.05949 62.871676) (xy 157.601324 63.41351)
-				(xy 157.601326 63.413511) (xy 157.60133 63.413514) (xy 157.695343 63.467792) (xy 157.695347 63.467793)
-				(xy 157.695348 63.467794) (xy 157.726854 63.485984) (xy 157.866864 63.5235) (xy 157.866867 63.5235)
-				(xy 158.633133 63.5235) (xy 158.633135 63.5235) (xy 158.633136 63.5235) (xy 158.773146 63.485984)
-				(xy 158.804652 63.467794) (xy 158.870738 63.42964) (xy 158.875115 63.427113) (xy 158.937115 63.4105)
-				(xy 159.2655 63.4105) (xy 159.332539 63.430185) (xy 159.378294 63.482989) (xy 159.3895 63.5345)
-				(xy 159.3895 63.903102) (xy 159.393761 63.938587) (xy 159.400122 63.991561) (xy 159.400122 63.991563)
-				(xy 159.400123 63.991564) (xy 159.406241 64.007078) (xy 159.455639 64.132343) (xy 159.547077 64.252922)
-				(xy 159.667656 64.34436) (xy 159.667657 64.34436) (xy 159.667658 64.344361) (xy 159.808436 64.399877)
-				(xy 159.896898 64.4105) (xy 159.896903 64.4105) (xy 161.283097 64.4105) (xy 161.283102 64.4105)
-				(xy 161.371564 64.399877) (xy 161.512342 64.344361) (xy 161.632922 64.252922) (xy 161.724361 64.132342)
-				(xy 161.779877 63.991564) (xy 161.7905 63.903102) (xy 161.7905 61.816898) (xy 161.779877 61.728436)
-				(xy 161.724361 61.587658) (xy 161.72436 61.587657) (xy 161.72436 61.587656) (xy 161.632922 61.467077)
-				(xy 161.512343 61.375639) (xy 161.401608 61.331971) (xy 161.371564 61.320123) (xy 161.371563 61.320122)
-				(xy 161.371561 61.320122) (xy 161.325926 61.314642) (xy 161.283102 61.3095) (xy 159.896898 61.3095)
-				(xy 159.857853 61.314188) (xy 159.808438 61.320122) (xy 159.667656 61.375639) (xy 159.547077 61.467077)
-				(xy 159.455639 61.587656) (xy 159.400122 61.728438) (xy 159.396078 61.762117) (xy 159.3895 61.816898)
-				(xy 159.3895 61.816903) (xy 159.3895 62.1855) (xy 159.369815 62.252539) (xy 159.317011 62.298294)
-				(xy 159.2655 62.3095) (xy 158.601186 62.3095) (xy 158.496181 62.337636) (xy 158.49618 62.337635)
-				(xy 158.461178 62.347015) (xy 158.461169 62.347019) (xy 158.359206 62.405887) (xy 158.297207 62.4225)
-				(xy 158.218726 62.4225) (xy 158.151687 62.402815) (xy 158.131045 62.386181) (xy 158.076962 62.332098)
-				(xy 158.044869 62.276513) (xy 158.012984 62.157515) (xy 158.005958 62.145345) (xy 158.005958 62.145344)
-				(xy 157.940512 62.031988) (xy 157.940508 62.031983) (xy 154.920706 59.012181) (xy 154.887221 58.950858)
-				(xy 154.892205 58.881166) (xy 154.934077 58.825233) (xy 154.999541 58.800816) (xy 155.008387 58.8005)
-				(xy 155.953507 58.8005)
+				(xy 157.490342 60.285975) (xy 157.490345 60.285977) (xy 157.628764 60.378465) (xy 157.662402 60.400941)
+				(xy 157.85358 60.48013) (xy 157.993638 60.507989) (xy 158.05653 60.520499) (xy 158.056534 60.5205)
+				(xy 158.056535 60.5205) (xy 158.263465 60.5205) (xy 163.924481 60.5205) (xy 163.99152 60.540185)
+				(xy 164.037275 60.592989) (xy 164.047219 60.662147) (xy 164.018194 60.725703) (xy 164.012162 60.732181)
+				(xy 163.034713 61.709628) (xy 162.97339 61.743113) (xy 162.960289 61.745236) (xy 162.949305 61.746416)
+				(xy 162.907516 61.750908) (xy 162.772671 61.801202) (xy 162.772664 61.801206) (xy 162.657455 61.887452)
+				(xy 162.657452 61.887455) (xy 162.571206 62.002664) (xy 162.571202 62.002671) (xy 162.520908 62.137517)
+				(xy 162.514501 62.197116) (xy 162.5145 62.197135) (xy 162.5145 62.842869) (xy 162.514501 62.842876)
+				(xy 162.520908 62.902483) (xy 162.571202 63.037328) (xy 162.571203 63.03733) (xy 162.654685 63.148847)
+				(xy 162.679102 63.214311) (xy 162.664251 63.282584) (xy 162.624309 63.32626) (xy 162.545348 63.37902)
+				(xy 162.545343 63.379024) (xy 162.477906 63.446459) (xy 162.477902 63.446465) (xy 162.349025 63.575341)
+				(xy 162.349024 63.575342) (xy 162.234058 63.747403) (xy 162.15487 63.938579) (xy 162.154868 63.938587)
+				(xy 162.1145 64.14153) (xy 162.1145 65.318506) (xy 162.094815 65.385545) (xy 162.078181 65.406187)
+				(xy 161.899248 65.585119) (xy 161.837925 65.618604) (xy 161.768233 65.61362) (xy 161.712763 65.572364)
+				(xy 161.702671 65.559056) (xy 161.632922 65.467078) (xy 161.63292 65.467077) (xy 161.63292 65.467076)
+				(xy 161.512343 65.375639) (xy 161.416192 65.337722) (xy 161.371564 65.320123) (xy 161.371563 65.320122)
+				(xy 161.371561 65.320122) (xy 161.325926 65.314642) (xy 161.283102 65.3095) (xy 159.896898 65.3095)
+				(xy 159.857853 65.314188) (xy 159.808438 65.320122) (xy 159.667656 65.375639) (xy 159.547077 65.467077)
+				(xy 159.455639 65.587656) (xy 159.400122 65.728438) (xy 159.398383 65.742922) (xy 159.3895 65.816898)
+				(xy 159.3895 67.903102) (xy 159.395126 67.949954) (xy 159.400122 67.991561) (xy 159.455639 68.132343)
+				(xy 159.547077 68.252922) (xy 159.667658 68.344361) (xy 159.66766 68.344362) (xy 159.692205 68.354042)
+				(xy 159.747349 68.396948) (xy 159.770542 68.462855) (xy 159.754421 68.53084) (xy 159.734396 68.557077)
+				(xy 155.734491 72.556983) (xy 155.734489 72.556985) (xy 155.710602 72.598361) (xy 155.689789 72.634412)
+				(xy 155.68973 72.634514) (xy 155.689728 72.634516) (xy 155.662018 72.682509) (xy 155.662017 72.68251)
+				(xy 155.650817 72.724308) (xy 155.6245 72.822525) (xy 155.6245 72.822527) (xy 155.6245 77.034683)
+				(xy 155.604815 77.101722) (xy 155.573385 77.135001) (xy 155.425505 77.242441) (xy 155.4255 77.242445)
+				(xy 155.297445 77.3705) (xy 155.297441 77.370505) (xy 155.191006 77.517002) (xy 155.108788 77.67836)
+				(xy 155.108787 77.678363) (xy 155.052829 77.850589) (xy 155.0245 78.029448) (xy 155.0245 78.210551)
+				(xy 155.052829 78.38941) (xy 155.108787 78.561636) (xy 155.108788 78.561639) (xy 155.180584 78.702544)
+				(xy 155.191004 78.722994) (xy 155.240245 78.790769) (xy 155.263725 78.856575) (xy 155.2479 78.924629)
+				(xy 155.197794 78.973324) (xy 155.129316 78.987199) (xy 155.077928 78.971042) (xy 155.004237 78.928497)
+				(xy 154.929192 78.908389) (xy 154.896018 78.8995) (xy 154.896017 78.8995) (xy 153.546411 78.8995)
+				(xy 153.479372 78.879815) (xy 153.433617 78.827011) (xy 153.423673 78.757853) (xy 153.435927 78.719204)
+				(xy 153.516209 78.561644) (xy 153.516212 78.561636) (xy 153.540291 78.487527) (xy 153.572171 78.389409)
+				(xy 153.590181 78.275701) (xy 153.6005 78.210551) (xy 153.6005 78.029448) (xy 153.580269 77.901721)
+				(xy 153.572171 77.850591) (xy 153.523404 77.700498) (xy 153.516212 77.678363) (xy 153.516211 77.67836)
+				(xy 153.479741 77.606785) (xy 153.433996 77.517006) (xy 153.382586 77.446246) (xy 153.327558 77.370505)
+				(xy 153.327554 77.3705) (xy 153.199499 77.242445) (xy 153.199494 77.242441) (xy 153.052997 77.136006)
+				(xy 153.052996 77.136005) (xy 153.052994 77.136004) (xy 152.966422 77.091893) (xy 152.891639 77.053788)
+				(xy 152.891636 77.053787) (xy 152.71941 76.997829) (xy 152.559321 76.972473) (xy 152.496186 76.942544)
+				(xy 152.459255 76.883232) (xy 152.460253 76.81337) (xy 152.498863 76.755137) (xy 152.559321 76.727527)
+				(xy 152.641099 76.714574) (xy 152.719409 76.702171) (xy 152.891639 76.646211) (xy 153.052994 76.563996)
+				(xy 153.199501 76.457553) (xy 153.327553 76.329501) (xy 153.433996 76.182994) (xy 153.516211 76.021639)
+				(xy 153.572171 75.849409) (xy 153.588886 75.743874) (xy 153.6005 75.670551) (xy 153.6005 75.489448)
+				(xy 153.581177 75.367452) (xy 153.572171 75.310591) (xy 153.536041 75.199392) (xy 153.516212 75.138363)
+				(xy 153.516211 75.13836) (xy 153.462554 75.033054) (xy 153.433996 74.977006) (xy 153.399558 74.929606)
+				(xy 153.327558 74.830505) (xy 153.327554 74.8305) (xy 153.199499 74.702445) (xy 153.199494 74.702441)
+				(xy 153.052997 74.596006) (xy 153.052996 74.596005) (xy 153.052994 74.596004) (xy 152.992801 74.565334)
+				(xy 152.891639 74.513788) (xy 152.891636 74.513787) (xy 152.71941 74.457829) (xy 152.559321 74.432473)
+				(xy 152.496186 74.402544) (xy 152.459255 74.343232) (xy 152.460253 74.27337) (xy 152.498863 74.215137)
+				(xy 152.559321 74.187527) (xy 152.629425 74.176422) (xy 152.719409 74.162171) (xy 152.891639 74.106211)
+				(xy 153.052994 74.023996) (xy 153.199501 73.917553) (xy 153.327553 73.789501) (xy 153.433996 73.642994)
+				(xy 153.516211 73.481639) (xy 153.572171 73.309409) (xy 153.592006 73.184174) (xy 153.6005 73.130551)
+				(xy 153.6005 72.949448) (xy 153.580452 72.822876) (xy 153.572171 72.770591) (xy 153.527958 72.634514)
+				(xy 153.516212 72.598363) (xy 153.516211 72.59836) (xy 153.466105 72.500023) (xy 153.433996 72.437006)
+				(xy 153.396073 72.384809) (xy 153.327558 72.290505) (xy 153.327554 72.2905) (xy 153.199499 72.162445)
+				(xy 153.199494 72.162441) (xy 153.052997 72.056006) (xy 153.052996 72.056005) (xy 153.052994 72.056004)
+				(xy 152.992403 72.025131) (xy 152.891639 71.973788) (xy 152.891636 71.973787) (xy 152.71941 71.917829)
+				(xy 152.559321 71.892473) (xy 152.496186 71.862544) (xy 152.459255 71.803232) (xy 152.460253 71.73337)
+				(xy 152.498863 71.675137) (xy 152.559321 71.647527) (xy 152.629425 71.636422) (xy 152.719409 71.622171)
+				(xy 152.891639 71.566211) (xy 153.052994 71.483996) (xy 153.199501 71.377553) (xy 153.327553 71.249501)
+				(xy 153.433996 71.102994) (xy 153.516211 70.941639) (xy 153.572171 70.769409) (xy 153.590393 70.65436)
+				(xy 153.6005 70.590551) (xy 153.6005 70.409448) (xy 153.579998 70.280008) (xy 153.572171 70.230591)
+				(xy 153.537887 70.125075) (xy 153.516212 70.058363) (xy 153.516211 70.05836) (xy 153.453753 69.935782)
+				(xy 153.433996 69.897006) (xy 153.329653 69.753389) (xy 153.327558 69.750505) (xy 153.327554 69.7505)
+				(xy 153.199499 69.622445) (xy 153.199494 69.622441) (xy 153.052997 69.516006) (xy 153.052996 69.516005)
+				(xy 153.052994 69.516004) (xy 153.0013 69.489664) (xy 152.891639 69.433788) (xy 152.891636 69.433787)
+				(xy 152.71941 69.377829) (xy 152.559321 69.352473) (xy 152.496186 69.322544) (xy 152.459255 69.263232)
+				(xy 152.460253 69.19337) (xy 152.498863 69.135137) (xy 152.559321 69.107527) (xy 152.629425 69.096422)
+				(xy 152.719409 69.082171) (xy 152.891639 69.026211) (xy 153.052994 68.943996) (xy 153.199501 68.837553)
+				(xy 153.327553 68.709501) (xy 153.433996 68.562994) (xy 153.516211 68.401639) (xy 153.516784 68.399877)
+				(xy 153.536351 68.339654) (xy 153.572171 68.229409) (xy 153.590132 68.116007) (xy 153.6005 68.050551)
+				(xy 153.6005 67.869448) (xy 153.573223 67.697234) (xy 153.572171 67.690591) (xy 153.537889 67.585079)
+				(xy 153.516212 67.518363) (xy 153.516211 67.51836) (xy 153.483832 67.454815) (xy 153.433996 67.357006)
+				(xy 153.399489 67.309511) (xy 153.327558 67.210505) (xy 153.327554 67.2105) (xy 153.199499 67.082445)
+				(xy 153.199494 67.082441) (xy 153.052997 66.976006) (xy 153.052996 66.976005) (xy 153.052994 66.976004)
+				(xy 153.0013 66.949664) (xy 152.891639 66.893788) (xy 152.891636 66.893787) (xy 152.71941 66.837829)
+				(xy 152.559321 66.812473) (xy 152.496186 66.782544) (xy 152.459255 66.723232) (xy 152.460253 66.65337)
+				(xy 152.498863 66.595137) (xy 152.559321 66.567527) (xy 152.632058 66.556006) (xy 152.719409 66.542171)
+				(xy 152.891639 66.486211) (xy 153.052994 66.403996) (xy 153.199501 66.297553) (xy 153.327553 66.169501)
+				(xy 153.433996 66.022994) (xy 153.489937 65.913203) (xy 153.53791 65.862409) (xy 153.600421 65.8455)
+				(xy 155.514901 65.8455) (xy 155.58194 65.865185) (xy 155.602582 65.881818) (xy 155.681284 65.96052)
+				(xy 155.681286 65.960521) (xy 155.68129 65.960524) (xy 155.818209 66.039573) (xy 155.818216 66.039577)
+				(xy 155.970943 66.0805) (xy 155.970945 66.0805) (xy 156.129055 66.0805) (xy 156.129057 66.0805)
+				(xy 156.281784 66.039577) (xy 156.418716 65.96052) (xy 156.53052 65.848716) (xy 156.609577 65.711784)
+				(xy 156.6505 65.559057) (xy 156.6505 65.400943) (xy 156.609577 65.248216) (xy 156.587528 65.210025)
+				(xy 156.530524 65.11129) (xy 156.530518 65.111282) (xy 156.418717 64.999481) (xy 156.418709 64.999475)
+				(xy 156.28179 64.920426) (xy 156.281786 64.920424) (xy 156.281784 64.920423) (xy 156.129057 64.8795)
+				(xy 155.970943 64.8795) (xy 155.818216 64.920423) (xy 155.818213 64.920424) (xy 155.718685 64.977887)
+				(xy 155.656685 64.9945) (xy 153.600421 64.9945) (xy 153.533382 64.974815) (xy 153.489937 64.926796)
+				(xy 153.433996 64.817006) (xy 153.433994 64.817003) (xy 153.433993 64.817001) (xy 153.327558 64.670505)
+				(xy 153.327554 64.6705) (xy 153.199499 64.542445) (xy 153.199494 64.542441) (xy 153.052997 64.436006)
+				(xy 153.052996 64.436005) (xy 153.052994 64.436004) (xy 153.0013 64.409664) (xy 152.891639 64.353788)
+				(xy 152.891636 64.353787) (xy 152.71941 64.297829) (xy 152.559321 64.272473) (xy 152.496186 64.242544)
+				(xy 152.459255 64.183232) (xy 152.460253 64.11337) (xy 152.498863 64.055137) (xy 152.559321 64.027527)
+				(xy 152.629425 64.016422) (xy 152.719409 64.002171) (xy 152.891639 63.946211) (xy 153.052994 63.863996)
+				(xy 153.199501 63.757553) (xy 153.327553 63.629501) (xy 153.433996 63.482994) (xy 153.516211 63.321639)
+				(xy 153.572171 63.149409) (xy 153.586765 63.057259) (xy 153.6005 62.970551) (xy 153.6005 62.789448)
+				(xy 153.576177 62.635886) (xy 153.572171 62.610591) (xy 153.516211 62.438361) (xy 153.516211 62.43836)
+				(xy 153.469837 62.347348) (xy 153.433996 62.277006) (xy 153.385562 62.210342) (xy 153.327558 62.130505)
+				(xy 153.327554 62.1305) (xy 153.199499 62.002445) (xy 153.199494 62.002441) (xy 153.052997 61.896006)
+				(xy 153.052996 61.896005) (xy 153.052994 61.896004) (xy 153.0013 61.869664) (xy 152.891639 61.813788)
+				(xy 152.891636 61.813787) (xy 152.71941 61.757829) (xy 152.559321 61.732473) (xy 152.496186 61.702544)
+				(xy 152.459255 61.643232) (xy 152.460253 61.57337) (xy 152.498863 61.515137) (xy 152.559321 61.487527)
+				(xy 152.629425 61.476422) (xy 152.719409 61.462171) (xy 152.891639 61.406211) (xy 153.052994 61.323996)
+				(xy 153.199501 61.217553) (xy 153.327553 61.089501) (xy 153.433996 60.942994) (xy 153.516211 60.781639)
+				(xy 153.572171 60.609409) (xy 153.590694 60.492461) (xy 153.6005 60.430551) (xy 153.6005 60.249448)
+				(xy 153.582614 60.136528) (xy 153.572171 60.070591) (xy 153.516211 59.898361) (xy 153.516211 59.89836)
+				(xy 153.48683 59.840697) (xy 153.433996 59.737006) (xy 153.403317 59.69478) (xy 153.327558 59.590505)
+				(xy 153.327554 59.5905) (xy 153.199499 59.462445) (xy 153.18999 59.455536) (xy 153.147326 59.400204)
+				(xy 153.14135 59.33059) (xy 153.173958 59.268797) (xy 153.175129 59.267608) (xy 153.394963 59.047774)
+				(xy 153.456284 59.014291) (xy 153.525976 59.019275) (xy 153.581909 59.061147) (xy 153.602416 59.103362)
+				(xy 153.618552 59.163579) (xy 153.618553 59.16358) (xy 153.637016 59.232485) (xy 153.707597 59.354737)
+				(xy 153.709489 59.358013) (xy 153.709491 59.358016) (xy 156.923036 62.571561) (xy 156.95513 62.627148)
+				(xy 156.977425 62.710353) (xy 156.977424 62.710353) (xy 156.987013 62.746139) (xy 156.987016 62.746146)
+				(xy 157.05949 62.871676) (xy 157.601324 63.41351) (xy 157.601326 63.413511) (xy 157.60133 63.413514)
+				(xy 157.695343 63.467792) (xy 157.695347 63.467793) (xy 157.695348 63.467794) (xy 157.726854 63.485984)
+				(xy 157.866864 63.5235) (xy 157.866867 63.5235) (xy 158.633133 63.5235) (xy 158.633135 63.5235)
+				(xy 158.633136 63.5235) (xy 158.773146 63.485984) (xy 158.804652 63.467794) (xy 158.870738 63.42964)
+				(xy 158.875115 63.427113) (xy 158.937115 63.4105) (xy 159.2655 63.4105) (xy 159.332539 63.430185)
+				(xy 159.378294 63.482989) (xy 159.3895 63.5345) (xy 159.3895 63.903102) (xy 159.393761 63.938587)
+				(xy 159.400122 63.991561) (xy 159.400122 63.991563) (xy 159.400123 63.991564) (xy 159.406241 64.007078)
+				(xy 159.455639 64.132343) (xy 159.547077 64.252922) (xy 159.667656 64.34436) (xy 159.667657 64.34436)
+				(xy 159.667658 64.344361) (xy 159.808436 64.399877) (xy 159.896898 64.4105) (xy 159.896903 64.4105)
+				(xy 161.283097 64.4105) (xy 161.283102 64.4105) (xy 161.371564 64.399877) (xy 161.512342 64.344361)
+				(xy 161.632922 64.252922) (xy 161.724361 64.132342) (xy 161.779877 63.991564) (xy 161.7905 63.903102)
+				(xy 161.7905 61.816898) (xy 161.779877 61.728436) (xy 161.724361 61.587658) (xy 161.72436 61.587657)
+				(xy 161.72436 61.587656) (xy 161.632922 61.467077) (xy 161.512343 61.375639) (xy 161.401608 61.331971)
+				(xy 161.371564 61.320123) (xy 161.371563 61.320122) (xy 161.371561 61.320122) (xy 161.325926 61.314642)
+				(xy 161.283102 61.3095) (xy 159.896898 61.3095) (xy 159.857853 61.314188) (xy 159.808438 61.320122)
+				(xy 159.667656 61.375639) (xy 159.547077 61.467077) (xy 159.455639 61.587656) (xy 159.400122 61.728438)
+				(xy 159.396078 61.762117) (xy 159.3895 61.816898) (xy 159.3895 61.816903) (xy 159.3895 62.1855)
+				(xy 159.369815 62.252539) (xy 159.317011 62.298294) (xy 159.2655 62.3095) (xy 158.601186 62.3095)
+				(xy 158.496181 62.337636) (xy 158.49618 62.337635) (xy 158.461178 62.347015) (xy 158.461169 62.347019)
+				(xy 158.359206 62.405887) (xy 158.297207 62.4225) (xy 158.218726 62.4225) (xy 158.151687 62.402815)
+				(xy 158.131045 62.386181) (xy 158.076962 62.332098) (xy 158.044869 62.276513) (xy 158.012984 62.157515)
+				(xy 158.005958 62.145345) (xy 158.005958 62.145344) (xy 157.940512 62.031988) (xy 157.940508 62.031983)
+				(xy 154.920706 59.012181) (xy 154.887221 58.950858) (xy 154.892205 58.881166) (xy 154.934077 58.825233)
+				(xy 154.999541 58.800816) (xy 155.008387 58.8005) (xy 155.953507 58.8005)
 			)
 		)
 		(filled_polygon
@@ -58419,15 +59769,15 @@
 				(xy 158.273668 56.75006) (xy 158.269571 56.746953) (xy 158.22805 56.690759) (xy 158.2205 56.648152)
 				(xy 158.2205 54.104171) (xy 158.240185 54.037132) (xy 158.292989 53.991377) (xy 158.362147 53.981433)
 				(xy 158.419424 54.005366) (xy 158.455025 54.032364) (xy 158.58941 54.085359) (xy 158.673856 54.0955)
-				(xy 159.06239 54.0955) (xy 159.129429 54.115185) (xy 159.150071 54.131819) (xy 159.229515 54.211263)
-				(xy 159.308737 54.290485) (xy 159.405763 54.346503) (xy 159.513982 54.3755) (xy 159.513984 54.3755)
-				(xy 160.046016 54.3755) (xy 160.046018 54.3755) (xy 160.123552 54.354725) (xy 160.155645 54.3505)
-				(xy 162.261016 54.3505) (xy 162.261018 54.3505) (xy 162.369237 54.321503) (xy 162.466263 54.265485)
-				(xy 162.808514 53.923234) (xy 162.864532 53.826208) (xy 162.864532 53.826207) (xy 162.868596 53.819169)
-				(xy 162.870866 53.820479) (xy 162.90654 53.776194) (xy 162.972829 53.754116) (xy 162.992061 53.75492)
-				(xy 162.996885 53.7555) (xy 162.996888 53.7555) (xy 163.529167 53.7555) (xy 163.529173 53.7555)
-				(xy 163.613619 53.745359) (xy 163.748004 53.692364) (xy 163.863107 53.605078) (xy 163.939225 53.504701)
-				(xy 163.995418 53.463178) (xy 164.065139 53.458627)
+				(xy 159.06239 54.0955) (xy 159.129429 54.115185) (xy 159.150071 54.131819) (xy 159.308737 54.290485)
+				(xy 159.405763 54.346503) (xy 159.513982 54.3755) (xy 159.513984 54.3755) (xy 160.046016 54.3755)
+				(xy 160.046018 54.3755) (xy 160.123552 54.354725) (xy 160.155645 54.3505) (xy 162.261016 54.3505)
+				(xy 162.261018 54.3505) (xy 162.369237 54.321503) (xy 162.466263 54.265485) (xy 162.808514 53.923234)
+				(xy 162.864532 53.826208) (xy 162.864532 53.826207) (xy 162.868596 53.819169) (xy 162.870866 53.820479)
+				(xy 162.90654 53.776194) (xy 162.972829 53.754116) (xy 162.992061 53.75492) (xy 162.996885 53.7555)
+				(xy 162.996888 53.7555) (xy 163.529167 53.7555) (xy 163.529173 53.7555) (xy 163.613619 53.745359)
+				(xy 163.748004 53.692364) (xy 163.863107 53.605078) (xy 163.939225 53.504701) (xy 163.995418 53.463178)
+				(xy 164.065139 53.458627)
 			)
 		)
 		(filled_polygon
@@ -62398,8 +63748,8 @@
 				(xy 158.956418 45.094322) (xy 158.956421 45.094332) (xy 159.009221 45.221804) (xy 159.009228 45.221817)
 				(xy 159.085884 45.33654) (xy 159.085885 45.336541) (xy 159.085886 45.336542) (xy 159.168182 45.418838)
 				(xy 159.201666 45.480159) (xy 159.2045 45.506518) (xy 159.2045 48.749837) (xy 159.2045 48.861873)
-				(xy 159.233497 48.970092) (xy 159.289515 49.067118) (xy 163.997882 53.775485) (xy 164.094908 53.831503)
-				(xy 164.203127 53.8605) (xy 164.315164 53.8605) (xy 166.113587 53.8605) (xy 166.180626 53.880185)
+				(xy 159.233497 48.970092) (xy 159.289515 49.067118) (xy 163.91866 53.696263) (xy 163.997882 53.775485)
+				(xy 164.094908 53.831503) (xy 164.203127 53.8605) (xy 166.113587 53.8605) (xy 166.180626 53.880185)
 				(xy 166.226381 53.932989) (xy 166.23606 53.965102) (xy 166.247829 54.03941) (xy 166.303787 54.211636)
 				(xy 166.303788 54.211639) (xy 166.359664 54.3213) (xy 166.384327 54.369703) (xy 166.386006 54.372997)
 				(xy 166.492441 54.519494) (xy 166.492445 54.519499) (xy 166.6205 54.647554) (xy 166.620505 54.647558)

@@ -9393,7 +9393,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 228.6 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9404,7 +9404,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 228.6 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 228.6 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9497,7 +9508,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 111.76 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -9508,7 +9519,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 111.76 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 111.76 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -9611,7 +9633,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 290.83 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 290.83 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9705,7 +9738,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Jiangsu Changjing Electronics"
 			(at 76.2 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9716,7 +9749,18 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3904LT1G"
+		(property "MPN" "MMBT3904"
+			(at 76.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20526"
 			(at 76.2 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9922,7 +9966,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 290.83 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 290.83 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10015,7 +10070,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "(see LCSC C19077412)"
 			(at 31.75 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -10048,7 +10103,18 @@
 				)
 			)
 		)
-		(property "MPN" "BZT52C15-7-F"
+		(property "MPN" "BZT52C15"
+			(at 31.75 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19077412"
 			(at 31.75 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -10433,7 +10499,7 @@
 				)
 			)
 		)
-		(property "Value" "39R"
+		(property "Value" "300R"
 			(at 106.68 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10476,7 +10542,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 106.68 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10487,7 +10553,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0739RL"
+		(property "MPN" "0603WAF3000T5E"
+			(at 106.68 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23025"
 			(at 106.68 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10591,7 +10668,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 85.09 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10602,7 +10679,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
+			(at 85.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 85.09 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10696,7 +10784,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10707,7 +10795,18 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3906LT1G"
+		(property "MPN" "MMBT3906"
+			(at 62.23 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7420354"
 			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10825,7 +10924,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 57.15 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10836,7 +10935,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
+			(at 57.15 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 57.15 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -11163,7 +11273,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 302.26 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11174,7 +11284,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
+			(at 302.26 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 302.26 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11718,7 +11839,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "75pFC"
+		(property "Value" "68pF"
 			(at 317.5 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11762,7 +11883,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 313.69 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11773,7 +11894,18 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603FRNPO9BN750"
+		(property "MPN" "CL10C680JB8NNNC"
+			(at 313.69 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28262"
 			(at 313.69 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11863,7 +11995,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 62.23 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11874,7 +12006,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
+			(at 62.23 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 62.23 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11966,7 +12109,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 67.31 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11977,7 +12120,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "0603WAF2201T5E"
+			(at 67.31 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
 			(at 67.31 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12068,7 +12222,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 106.68 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12079,7 +12233,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07300RL"
+		(property "MPN" "0603WAF3000T5E"
+			(at 106.68 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23025"
 			(at 106.68 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12172,7 +12337,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 302.26 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -12183,7 +12348,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
+			(at 302.26 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 302.26 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -12334,7 +12510,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55a4e7ec-678e-48c1-805e-85d4de6a4702")
 		(property "Reference" "J5"
@@ -12392,7 +12568,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sullins Connector Solutions"
+		(property "Manufacturer" "JST"
 			(at 129.54 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -12601,7 +12777,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 168.91 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12612,7 +12788,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 168.91 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 168.91 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12703,7 +12890,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12714,7 +12901,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071ML"
+		(property "MPN" "0603WAF1004T5E"
+			(at 187.96 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
 			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12885,7 +13083,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12896,7 +13094,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12989,7 +13198,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 115.57 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13000,7 +13209,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071ML"
+		(property "MPN" "0603WAF1004T5E"
+			(at 115.57 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
 			(at 115.57 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13102,7 +13322,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 82.55 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -13113,7 +13333,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 82.55 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 82.55 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -13294,7 +13525,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A475KA8NQNC"
+		(property "MPN" "CL10A475KO8NNNC"
+			(at 124.46 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
 			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -13704,7 +13946,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 64.77 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 64.77 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -13951,6 +14204,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2761614"
+			(at 85.09 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4737df71-ea69-4b5d-904a-727683df7abc")
 		)
@@ -14137,7 +14401,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56pFC"
+		(property "Value" "68pF"
 			(at 317.5 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14181,7 +14445,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 313.69 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14192,7 +14456,18 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN560"
+		(property "MPN" "CL10C680JB8NNNC"
+			(at 313.69 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28262"
 			(at 313.69 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14476,6 +14751,17 @@
 			)
 		)
 		(property "MPN" "CL10B473KB8NNNC"
+			(at 99.06 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1622"
 			(at 99.06 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14773,7 +15059,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 163.83 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -14784,7 +15070,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0747KL"
+		(property "MPN" "0603WAF4702T5E"
+			(at 163.83 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
 			(at 163.83 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -14899,6 +15196,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 111.76 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6f1b7ac9-cee2-4e71-8b8f-01f2614b52d2")
 		)
@@ -14979,7 +15287,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 82.55 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -14990,7 +15298,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 82.55 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 82.55 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -15095,6 +15414,17 @@
 			)
 		)
 		(property "MPN" "CL21A106KAYNNNE"
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 223.52 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -15397,7 +15727,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 53.34 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -15408,7 +15738,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K1L"
+		(property "MPN" "0603WAF5101T5E"
+			(at 53.34 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
 			(at 53.34 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -15501,7 +15842,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 163.83 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -15512,7 +15853,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 163.83 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 163.83 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -15953,7 +16305,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 27.94 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15964,7 +16316,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 27.94 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 27.94 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16275,7 +16638,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Lite-On"
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
 			(at 67.31 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -16286,7 +16649,18 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C171KRKT"
+		(property "MPN" "NCD0805R1"
+			(at 67.31 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84256"
 			(at 67.31 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -16390,7 +16764,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 158.75 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16401,7 +16775,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0733KL"
+		(property "MPN" "0603WAF3302T5E"
+			(at 158.75 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4216"
 			(at 158.75 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16494,7 +16879,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -16505,7 +16890,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 67.31 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -16688,7 +17084,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 285.75 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 285.75 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -16781,7 +17188,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16792,7 +17199,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
+			(at 158.75 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16974,7 +17392,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 64.77 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 64.77 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -17594,6 +18023,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 223.52 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "aa0a5990-306e-4e3d-8a2e-d6b42d67a6f6")
 		)
@@ -17788,7 +18228,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "(see LCSC C19077412)"
 			(at 62.23 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17799,7 +18239,18 @@
 				)
 			)
 		)
-		(property "MPN" "BZT52C15-7-F"
+		(property "MPN" "BZT52C15"
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19077412"
 			(at 62.23 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17895,7 +18346,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Jiangsu Changjing Electronics"
 			(at 91.44 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -17906,7 +18357,18 @@
 				)
 			)
 		)
-		(property "MPN" "2N7002LT1G"
+		(property "MPN" "2N7002"
+			(at 91.44 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8545"
 			(at 91.44 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -18014,6 +18476,17 @@
 			)
 		)
 		(property "MPN" "CL21A106KAYNNNE"
+			(at 95.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 95.25 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -18193,7 +18666,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KA8NNNC"
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 153.67 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
 			(at 153.67 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -18386,7 +18870,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 53.34 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18397,7 +18881,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K1L"
+		(property "MPN" "0603WAF5101T5E"
+			(at 53.34 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
 			(at 53.34 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18813,7 +19308,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 266.7 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -18824,7 +19319,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 266.7 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 266.7 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -19029,7 +19535,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 228.6 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -19040,7 +19546,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 228.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 228.6 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -19237,7 +19754,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 266.7 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19248,7 +19765,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 266.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 266.7 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19352,7 +19880,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KA8NNNC"
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 57.15 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -19634,7 +20173,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 175.26 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -19645,7 +20184,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0603WAF1001T5E"
+			(at 175.26 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 175.26 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -19892,7 +20442,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 67.31 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19903,7 +20453,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0747KL"
+		(property "MPN" "0603WAF4702T5E"
+			(at 67.31 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
 			(at 67.31 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -20086,7 +20647,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MOQNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 285.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 285.75 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -20365,7 +20937,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 115.57 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -20376,7 +20948,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071ML"
+		(property "MPN" "0603WAF1004T5E"
+			(at 115.57 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
 			(at 115.57 162.56 0)
 			(hide yes)
 			(show_name no)
